@@ -1,6 +1,24 @@
 [
  {
   "source": "Sulat",
+  "title": "Yotpo is behind a third of Australia’s December breach records",
+  "link": "https://news.sulat.com/2026/12/25/australia-breach-register/",
+  "date": "2026-12-25T10:54:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Cyber attacks keep Asia-Pacific banks on watch over the holidays",
+  "link": "https://news.sulat.com/2026/12/25/asia-banks-holiday-cyber-alert/",
+  "date": "2026-12-25T06:18:35+00:00"
+ },
+ {
+  "source": "ABC News",
+  "title": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+  "link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+  "date": "2026-12-25T06:14:39+00:00"
+ },
+ {
+  "source": "Sulat",
   "title": "New World and PAK’nSAVE websites offline after attempted cyber attack",
   "link": "https://news.sulat.com/2026/12/25/foodstuffs-website-outage/",
   "date": "2026-12-25T00:20:44+00:00"
@@ -23398,35 +23416,5 @@
   "title": "CVE-2026-111497 Google Brotli: Google Brotli Unchecked Return Value Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
   "date": "2026-10-27T00:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-83519 Windows Error Reporting Remote Code Execution Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83519",
-  "date": "2026-10-26T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-70338 Microsoft PowerShell Security Feature Bypass Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70338",
-  "date": "2026-10-26T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-69926 Desktop Window Manager Elevation of Privilege Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69926",
-  "date": "2026-10-26T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-69923 Windows AI Elevation of Privilege Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69923",
-  "date": "2026-10-26T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-105728 Dynamics Business Central Information Disclosure Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105728",
-  "date": "2026-10-26T14:00:00+00:00"
  }
 ]
