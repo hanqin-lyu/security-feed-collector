@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-25 14:01 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-25 23:03 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-25T14:01:34+00:00)
-- ABC News: OK (last success: 2026-12-25T14:01:34+00:00)
-- Sulat: OK (last success: 2026-12-25T14:01:34+00:00)
-- CISA KEV: OK (last success: 2026-12-25T14:01:34+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-25T14:01:34+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-25T23:03:20+00:00)
+- ABC News: OK (last success: 2026-12-25T23:03:20+00:00)
+- Sulat: OK (last success: 2026-12-25T23:03:20+00:00)
+- CISA KEV: OK (last success: 2026-12-25T23:03:20+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-25T23:03:20+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -28,8 +28,9 @@ Updated 2026-12-25 14:01 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (10)
+## Sulat (11)
 
+- 2026-12-25 [HelloFresh says hackers used AI to reach customer data](<https://news.sulat.com/2026/12/26/hellofresh-data-breach/>)
 - 2026-12-25 [Yotpo is behind a third of Australia’s December breach records](<https://news.sulat.com/2026/12/25/australia-breach-register/>)
 - 2026-12-25 [Cyber attacks keep Asia-Pacific banks on watch over the holidays](<https://news.sulat.com/2026/12/25/asia-banks-holiday-cyber-alert/>)
 - 2026-12-25 [New World and PAK’nSAVE websites offline after attempted cyber attack](<https://news.sulat.com/2026/12/25/foodstuffs-website-outage/>)
@@ -87,7 +88,7 @@ Updated 2026-12-25 14:01 UTC. Titles and links only; open the link before citing
 - 2026-12-15 [CVE-2026-142119 ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-142119>)
 - 2026-12-15 [CVE-2026-123903 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-123903>)
 
-## Microsoft MSRC (569)
+## Microsoft MSRC (566)
 
 - 2026-12-23 [CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748>)
 - 2026-12-23 [ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)](<https://msrc.microsoft.com/update-guide/vulnerability/ADV260003>)
@@ -169,4 +170,4 @@ Updated 2026-12-25 14:01 UTC. Titles and links only; open the link before citing
 - 2026-12-18 [Chromium CVE-2026-153305: Out of bounds read in Skia in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153305>)
 - 2026-12-18 [Chromium CVE-2026-153303: Use after free in MediaStream in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153303>)
 - 2026-12-18 [Chromium CVE-2026-153302: Incorrect authorization in SiteIsolation in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153302>)
-- ...and 489 more in data/items.json
+- ...and 486 more in data/items.json
