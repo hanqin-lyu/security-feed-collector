@@ -2,8 +2,6 @@
   "keywords": "\\b(cyber\\w*|hack\\w*|breach\\w*|ransomware|malware|phish\\w*|vishing|scam\\w*|skimming|vulnerabilit\\w*|exploit\\w*|zero.day|CVE-\\d+|patch\\w*|passkeys?|credentials?|data leak\\w*|DDoS|botnet|spyware|infosec|ASD|ACSC|security flaws?)\\b",
   "sources": [
     {"name": "Microsoft Security Blog", "url": "https://www.microsoft.com/en-us/security/blog/feed/"},
-    {"name": "ASD ACSC Alerts", "url": "https://www.cyber.gov.au/rss/alerts"},
-    {"name": "ASD ACSC Advisories", "url": "https://www.cyber.gov.au/rss/advisories"},
     {"name": "ABC News", "url": "https://www.abc.net.au/news/feed/51120/rss.xml", "filter": true},
     {"name": "Sulat", "url": "https://news.sulat.com/feed/", "filter": true},
     {"name": "CISA KEV", "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json", "type": "kev"},
