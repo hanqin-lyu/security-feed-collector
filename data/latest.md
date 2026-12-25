@@ -1,16 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-25 03:56 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-25 04:04 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-25T03:56:19+00:00)
-- ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2026-12-25T03:56:19+00:00)
-- Sulat: OK (last success: 2026-12-25T03:56:19+00:00)
-- CISA KEV: OK (last success: 2026-12-25T03:56:19+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-25T03:56:19+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-25T04:04:44+00:00)
+- ABC News: OK (last success: 2026-12-25T04:04:44+00:00)
+- Sulat: OK (last success: 2026-12-25T04:04:44+00:00)
+- CISA KEV: OK (last success: 2026-12-25T04:04:44+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-25T04:04:44+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -24,12 +22,6 @@ Updated 2026-12-25 03:56 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [How Project Hyenas found a missing reference in ksmbd](<https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/>)
 - 2026-12-15 [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](<https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/>)
 - 2026-12-14 [Agentic offensive framework used in software supply chain attack affecting hundreds](<https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>)
-
-## ASD ACSC Alerts (0)
-
-
-## ASD ACSC Advisories (0)
-
 
 ## ABC News (1)
 
