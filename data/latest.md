@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-26 06:12 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-26 13:26 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-26T06:12:48+00:00)
-- ABC News: OK (last success: 2026-12-26T06:12:48+00:00)
-- Sulat: OK (last success: 2026-12-26T06:12:48+00:00)
-- CISA KEV: OK (last success: 2026-12-26T06:12:48+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-26T06:12:48+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-26T13:26:03+00:00)
+- ABC News: OK (last success: 2026-12-26T13:26:03+00:00)
+- Sulat: OK (last success: 2026-12-26T13:26:03+00:00)
+- CISA KEV: OK (last success: 2026-12-26T13:26:03+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-26T13:26:03+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -25,7 +25,7 @@ Updated 2026-12-26 06:12 UTC. Titles and links only; open the link before citing
 
 ## ABC News (3)
 
-- 2026-12-26 [Card-skimming code affected Electrolux websites since September, company says](<https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944>)
+- 2026-12-26 [Electrolux says credit card-skimming code affected websites since September](<https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944>)
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 

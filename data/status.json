@@ -2,31 +2,31 @@
  "Microsoft Security Blog": {
   "ok": true,
   "error": "",
-  "last_success": "2026-12-26T06:12:48+00:00",
+  "last_success": "2026-12-26T13:26:03+00:00",
   "newest_item": "2026-12-23T22:22:29+00:00"
  },
  "ABC News": {
   "ok": true,
   "error": "",
-  "last_success": "2026-12-26T06:12:48+00:00",
-  "newest_item": "2026-12-26T05:45:50+00:00"
+  "last_success": "2026-12-26T13:26:03+00:00",
+  "newest_item": "2026-12-26T12:09:19+00:00"
  },
  "Sulat": {
   "ok": true,
   "error": "",
-  "last_success": "2026-12-26T06:12:48+00:00",
-  "newest_item": "2026-12-26T02:27:00+00:00"
+  "last_success": "2026-12-26T13:26:03+00:00",
+  "newest_item": "2026-12-26T06:22:10+00:00"
  },
  "CISA KEV": {
   "ok": true,
   "error": "",
-  "last_success": "2026-12-26T06:12:48+00:00",
+  "last_success": "2026-12-26T13:26:03+00:00",
   "newest_item": "2026-12-23T00:00:00+00:00"
  },
  "Microsoft MSRC": {
   "ok": true,
   "error": "",
-  "last_success": "2026-12-26T06:12:48+00:00",
+  "last_success": "2026-12-26T13:26:03+00:00",
   "newest_item": "2026-12-23T16:00:00+00:00"
  }
 }
