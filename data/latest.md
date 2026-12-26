@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-26 13:26 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-26 22:02 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-26T13:26:03+00:00)
-- ABC News: OK (last success: 2026-12-26T13:26:03+00:00)
-- Sulat: OK (last success: 2026-12-26T13:26:03+00:00)
-- CISA KEV: OK (last success: 2026-12-26T13:26:03+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-26T13:26:03+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-26T22:02:02+00:00)
+- ABC News: OK (last success: 2026-12-26T22:02:02+00:00)
+- Sulat: OK (last success: 2026-12-26T22:02:02+00:00)
+- CISA KEV: OK (last success: 2026-12-26T22:02:02+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-26T22:02:02+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -23,14 +23,18 @@ Updated 2026-12-26 13:26 UTC. Titles and links only; open the link before citing
 - 2026-12-15 [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](<https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/>)
 - 2026-12-14 [Agentic offensive framework used in software supply chain attack affecting hundreds](<https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>)
 
-## ABC News (3)
+## ABC News (5)
 
+- 2026-12-26 [Bunnings facial recognition rollout on track despite data breaches](<https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558>)
+- 2026-12-26 ['My heart sank': Family loses $7k in Booking.com scam](<https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556>)
 - 2026-12-26 [Electrolux says credit card-skimming code affected websites since September](<https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944>)
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (12)
+## Sulat (14)
 
+- 2026-12-26 [Marc Benioff and Admiral Paparo’s five steps for AI cyber attacks](<https://news.sulat.com/2026/12/27/benioff-paparo-cybersecurity/>)
+- 2026-12-26 [Orlando Health says AI hacking tool Artex is behind its cyberattack](<https://news.sulat.com/2026/12/27/orlando-health-cyberattack/>)
 - 2026-12-25 [Which bank cyber attacks used AI](<https://news.sulat.com/2026/12/26/bank-ai-attacks/>)
 - 2026-12-25 [HelloFresh says hackers used AI to reach customer data](<https://news.sulat.com/2026/12/26/hellofresh-data-breach/>)
 - 2026-12-25 [Yotpo is behind a third of Australia’s December breach records](<https://news.sulat.com/2026/12/25/australia-breach-register/>)
