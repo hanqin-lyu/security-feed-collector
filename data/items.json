@@ -1,5 +1,11 @@
 [
  {
+  "source": "ABC News",
+  "title": "Unravelling the demerit points scam promoted by a non-existent British lawyer",
+  "link": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+  "date": "2026-12-27T18:52:41+00:00"
+ },
+ {
   "source": "Sulat",
   "title": "Nature and Springer Nature journals are offline after a cybersecurity incident",
   "link": "https://news.sulat.com/2026/12/28/springer-nature-outage/",
@@ -21622,29 +21628,5 @@
   "title": "CVE-2026-76418 Cisco Secure Firewall ASA Software and Cisco Secure FTD Software: Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418",
   "date": "2026-10-29T00:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-62877 Windows Win32k Elevation of Privilege Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62877",
-  "date": "2026-10-28T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-62740 Windows Imaging Component Information Disclosure Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62740",
-  "date": "2026-10-28T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-57084 Windows File Explorer Information Disclosure Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-57084",
-  "date": "2026-10-28T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-57083 Windows Media Photo Codec Information Disclosure Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-57083",
-  "date": "2026-10-28T14:00:00+00:00"
  }
 ]

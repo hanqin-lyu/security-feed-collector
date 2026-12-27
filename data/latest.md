@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-27 13:37 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-27 22:27 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-27T13:37:13+00:00)
-- ABC News: OK (last success: 2026-12-27T13:37:13+00:00)
-- Sulat: OK (last success: 2026-12-27T13:37:13+00:00)
-- CISA KEV: OK (last success: 2026-12-27T13:37:13+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-27T13:37:13+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-27T22:27:52+00:00)
+- ABC News: OK (last success: 2026-12-27T22:27:52+00:00)
+- Sulat: OK (last success: 2026-12-27T22:27:52+00:00)
+- CISA KEV: OK (last success: 2026-12-27T22:27:52+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-27T22:27:52+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -23,8 +23,9 @@ Updated 2026-12-27 13:37 UTC. Titles and links only; open the link before citing
 - 2026-12-15 [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](<https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/>)
 - 2026-12-14 [Agentic offensive framework used in software supply chain attack affecting hundreds](<https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>)
 
-## ABC News (6)
+## ABC News (7)
 
+- 2026-12-27 [Unravelling the demerit points scam promoted by a non-existent British lawyer](<https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856>)
 - 2026-12-27 [Bunnings email raises possibility data breach is larger than first thought](<https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944>)
 - 2026-12-26 [Bunnings facial recognition rollout on track despite data breaches](<https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558>)
 - 2026-12-26 ['My heart sank': Family loses $7k in Booking.com scam](<https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556>)
