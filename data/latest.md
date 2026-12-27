@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-27 05:59 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-27 13:37 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-27T05:59:33+00:00)
-- ABC News: OK (last success: 2026-12-27T05:59:33+00:00)
-- Sulat: OK (last success: 2026-12-27T05:59:33+00:00)
-- CISA KEV: OK (last success: 2026-12-27T05:59:33+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-27T05:59:33+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-27T13:37:13+00:00)
+- ABC News: OK (last success: 2026-12-27T13:37:13+00:00)
+- Sulat: OK (last success: 2026-12-27T13:37:13+00:00)
+- CISA KEV: OK (last success: 2026-12-27T13:37:13+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-27T13:37:13+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -32,8 +32,10 @@ Updated 2026-12-27 05:59 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (14)
+## Sulat (16)
 
+- 2026-12-27 [Nature and Springer Nature journals are offline after a cybersecurity incident](<https://news.sulat.com/2026/12/28/springer-nature-outage/>)
+- 2026-12-27 [Singapore’s cyber security teams are working longer hours](<https://news.sulat.com/2026/12/27/singapore-cyber-teams/>)
 - 2026-12-26 [Marc Benioff and Admiral Paparo’s five steps for AI cyber attacks](<https://news.sulat.com/2026/12/27/benioff-paparo-cybersecurity/>)
 - 2026-12-26 [Orlando Health says AI hacking tool Artex is behind its cyberattack](<https://news.sulat.com/2026/12/27/orlando-health-cyberattack/>)
 - 2026-12-25 [Which bank cyber attacks used AI](<https://news.sulat.com/2026/12/26/bank-ai-attacks/>)
