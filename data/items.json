@@ -1,6 +1,402 @@
 [
  {
   "source": "ABC News",
+  "title": "Britain is facing a cyber attack on critical systems. Is Australia prepared?",
+  "link": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358",
+  "date": "2026-12-28T19:15:13+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "How to check your Ansible collections after the Galaxy breach",
+  "link": "https://news.sulat.com/2026/12/29/ansible-galaxy-compromise/",
+  "date": "2026-12-28T17:23:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-70294 Win32k Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-70167 Windows Domain Name Service Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69372 Windows Network File System Denial of Service Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-61359 Windows Storage Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61359",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "TP-Link and ASUS routers have a Wi-Fi flaw that needs patching",
+  "link": "https://news.sulat.com/2026/12/28/mediatek-wifi-router-flaw/",
+  "date": "2026-12-28T10:03:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Grazia Australia’s website is serving an iPhone exploit",
+  "link": "https://news.sulat.com/2026/12/28/grazia-iphone-exploit/",
+  "date": "2026-12-28T09:46:05+00:00"
+ },
+ {
+  "source": "ABC News",
   "title": "Scale of Bunnings cyber attack will take a long time to understand, expert warns",
   "link": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
   "date": "2026-12-28T03:24:19+00:00"
@@ -21634,11 +22030,5 @@
   "title": "CVE-2026-111357 Ivanti Connect Secure: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
   "date": "2026-10-30T00:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-88078 Microsoft Edge (Chromium-based) Spoofing Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88078",
-  "date": "2026-10-29T14:00:00+00:00"
  }
 ]
