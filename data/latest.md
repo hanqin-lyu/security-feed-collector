@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-27 22:27 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-28 06:56 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-27T22:27:52+00:00)
-- ABC News: OK (last success: 2026-12-27T22:27:52+00:00)
-- Sulat: OK (last success: 2026-12-27T22:27:52+00:00)
-- CISA KEV: OK (last success: 2026-12-27T22:27:52+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-27T22:27:52+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-28T06:56:20+00:00)
+- ABC News: OK (last success: 2026-12-28T06:56:20+00:00)
+- Sulat: OK (last success: 2026-12-28T06:56:20+00:00)
+- CISA KEV: OK (last success: 2026-12-28T06:56:20+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-28T06:56:20+00:00)
 
 ## Microsoft Security Blog (10)
 
@@ -23,8 +23,10 @@ Updated 2026-12-27 22:27 UTC. Titles and links only; open the link before citing
 - 2026-12-15 [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](<https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/>)
 - 2026-12-14 [Agentic offensive framework used in software supply chain attack affecting hundreds](<https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>)
 
-## ABC News (7)
+## ABC News (9)
 
+- 2026-12-28 [Scale of Bunnings cyber attack will take a long time to understand, expert warns](<https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342>)
+- 2026-12-28 [The card or cash dilemma in the cyber attack world](<https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368>)
 - 2026-12-27 [Unravelling the demerit points scam promoted by a non-existent British lawyer](<https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856>)
 - 2026-12-27 [Bunnings email raises possibility data breach is larger than first thought](<https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944>)
 - 2026-12-26 [Bunnings facial recognition rollout on track despite data breaches](<https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558>)
@@ -33,8 +35,11 @@ Updated 2026-12-27 22:27 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (16)
+## Sulat (19)
 
+- 2026-12-28 [Maybank Singapore will repay customers after a cyber attack moved their money](<https://news.sulat.com/2026/12/28/maybank-singapore-cyberattack/>)
+- 2026-12-27 [Booster says customers’ IRD numbers were accessed in a data breach](<https://news.sulat.com/2026/12/28/booster-data-breach/>)
+- 2026-12-27 [Hackers break into bank links at Chinese payment firms](<https://news.sulat.com/2026/12/28/china-payment-firms-hack/>)
 - 2026-12-27 [Nature and Springer Nature journals are offline after a cybersecurity incident](<https://news.sulat.com/2026/12/28/springer-nature-outage/>)
 - 2026-12-27 [Singapore’s cyber security teams are working longer hours](<https://news.sulat.com/2026/12/27/singapore-cyber-teams/>)
 - 2026-12-26 [Marc Benioff and Admiral Paparo’s five steps for AI cyber attacks](<https://news.sulat.com/2026/12/27/benioff-paparo-cybersecurity/>)

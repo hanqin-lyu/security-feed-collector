@@ -1,6 +1,36 @@
 [
  {
   "source": "ABC News",
+  "title": "Scale of Bunnings cyber attack will take a long time to understand, expert warns",
+  "link": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+  "date": "2026-12-28T03:24:19+00:00"
+ },
+ {
+  "source": "ABC News",
+  "title": "The card or cash dilemma in the cyber attack world",
+  "link": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
+  "date": "2026-12-28T02:16:35+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Maybank Singapore will repay customers after a cyber attack moved their money",
+  "link": "https://news.sulat.com/2026/12/28/maybank-singapore-cyberattack/",
+  "date": "2026-12-28T00:00:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Booster says customers’ IRD numbers were accessed in a data breach",
+  "link": "https://news.sulat.com/2026/12/28/booster-data-breach/",
+  "date": "2026-12-27T23:45:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Hackers break into bank links at Chinese payment firms",
+  "link": "https://news.sulat.com/2026/12/28/china-payment-firms-hack/",
+  "date": "2026-12-27T23:22:28+00:00"
+ },
+ {
+  "source": "ABC News",
   "title": "Unravelling the demerit points scam promoted by a non-existent British lawyer",
   "link": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
   "date": "2026-12-27T18:52:41+00:00"
@@ -21610,23 +21640,5 @@
   "title": "CVE-2026-88078 Microsoft Edge (Chromium-based) Spoofing Vulnerability",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88078",
   "date": "2026-10-29T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-19175 Use after free in Payments",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-19175",
-  "date": "2026-10-29T00:06:22+00:00"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-97229 GitLab Community Edition and Enterprise Edition: GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
-  "date": "2026-10-29T00:00:00+00:00"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-76418 Cisco Secure Firewall ASA Software and Cisco Secure FTD Software: Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418",
-  "date": "2026-10-29T00:00:00+00:00"
  }
 ]
