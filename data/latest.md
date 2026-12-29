@@ -1,14 +1,14 @@
 # Security feed: last 14 days
 
-Updated 2026-12-28 22:41 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-28T22:41:51+00:00)
-- ABC News: OK (last success: 2026-12-28T22:41:51+00:00)
-- Sulat: OK (last success: 2026-12-28T22:41:51+00:00)
-- CISA KEV: OK (last success: 2026-12-28T22:41:51+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-28T22:41:51+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-29T07:23:44+00:00)
+- ABC News: OK (last success: 2026-12-29T07:23:44+00:00)
+- Sulat: OK (last success: 2026-12-29T07:23:44+00:00)
+- CISA KEV: OK (last success: 2026-12-29T07:23:44+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-29T07:23:44+00:00)
 
 ## Microsoft Security Blog (9)
 
@@ -22,8 +22,9 @@ Updated 2026-12-28 22:41 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [How Project Hyenas found a missing reference in ksmbd](<https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/>)
 - 2026-12-15 [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](<https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/>)
 
-## ABC News (10)
+## ABC News (11)
 
+- 2026-12-29 [Alone Australia winner Gina Chick is ready for the 'hackapocalypse'](<https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652>)
 - 2026-12-28 [Britain is facing a cyber attack on critical systems. Is Australia prepared?](<https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358>)
 - 2026-12-28 [Scale of Bunnings cyber attack will take a long time to understand, expert warns](<https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342>)
 - 2026-12-28 [The card or cash dilemma in the cyber attack world](<https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368>)
@@ -35,8 +36,10 @@ Updated 2026-12-28 22:41 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (22)
+## Sulat (24)
 
+- 2026-12-29 [Marsh sees a surge in cyber insurance claims](<https://news.sulat.com/2026/12/29/marsh-cyber-insurance-claims/>)
+- 2026-12-28 [The 134,500 security flaws Anthropic says Claude helped find](<https://news.sulat.com/2026/12/29/project-glasswing-vulnerabilities/>)
 - 2026-12-28 [How to check your Ansible collections after the Galaxy breach](<https://news.sulat.com/2026/12/29/ansible-galaxy-compromise/>)
 - 2026-12-28 [TP-Link and ASUS routers have a Wi-Fi flaw that needs patching](<https://news.sulat.com/2026/12/28/mediatek-wifi-router-flaw/>)
 - 2026-12-28 [Grazia Australia’s website is serving an iPhone exploit](<https://news.sulat.com/2026/12/28/grazia-iphone-exploit/>)
@@ -60,8 +63,11 @@ Updated 2026-12-28 22:41 UTC. Titles and links only; open the link before citing
 - 2026-12-24 [Microsoft read hackers’ chats with their AI agents](<https://news.sulat.com/2026/12/24/attacker-ai-agent-chats/>)
 - 2026-12-24 [Xerox and Kodak shares jump as hacks revive paper and film](<https://news.sulat.com/2026/12/24/xerox-kodak-shares/>)
 
-## CISA KEV (43)
+## CISA KEV (44)
 
+- 2026-12-28 [CVE-2026-155261 Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-155261>)
+- 2026-12-28 [CVE-2026-152654 SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-152654>)
+- 2026-12-28 [CVE-2026-139968 Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-139968>)
 - 2026-12-23 [CVE-2026-156442 Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-156442>)
 - 2026-12-23 [CVE-2026-156441 Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-156441>)
 - 2026-12-23 [CVE-2026-144980 Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-144980>)
@@ -103,8 +109,6 @@ Updated 2026-12-28 22:41 UTC. Titles and links only; open the link before citing
 - 2026-12-16 [CVE-2022-32793 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-32793>)
 - 2026-12-16 [CVE-2022-26771 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-26771>)
 - 2026-12-16 [CVE-2022-0342 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-0342>)
-- 2026-12-15 [CVE-2026-142119 ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-142119>)
-- 2026-12-15 [CVE-2026-123903 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-123903>)
 
 ## Microsoft MSRC (627)
 

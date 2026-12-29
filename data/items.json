@@ -1,6 +1,24 @@
 [
  {
   "source": "ABC News",
+  "title": "Alone Australia winner Gina Chick is ready for the 'hackapocalypse'",
+  "link": "https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652",
+  "date": "2026-12-29T02:23:37+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Marsh sees a surge in cyber insurance claims",
+  "link": "https://news.sulat.com/2026/12/29/marsh-cyber-insurance-claims/",
+  "date": "2026-12-29T02:08:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "The 134,500 security flaws Anthropic says Claude helped find",
+  "link": "https://news.sulat.com/2026/12/29/project-glasswing-vulnerabilities/",
+  "date": "2026-12-28T23:44:00+00:00"
+ },
+ {
+  "source": "ABC News",
   "title": "Britain is facing a cyber attack on critical systems. Is Australia prepared?",
   "link": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358",
   "date": "2026-12-28T19:15:13+00:00"
@@ -406,6 +424,24 @@
   "title": "The card or cash dilemma in the cyber attack world",
   "link": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
   "date": "2026-12-28T02:16:35+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-155261 Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+  "date": "2026-12-28T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-152654 SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+  "date": "2026-12-28T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-139968 Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+  "date": "2026-12-28T00:00:00+00:00"
  },
  {
   "source": "Sulat",
@@ -22018,17 +22054,5 @@
   "title": "CVE-2026-118147 Visual Studio Spoofing Vulnerability",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118147",
   "date": "2026-10-30T14:00:00+00:00"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-118527 Ivanti Connect Secure: Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
-  "date": "2026-10-30T00:00:00+00:00"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-111357 Ivanti Connect Secure: Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
-  "date": "2026-10-30T00:00:00+00:00"
  }
 ]
