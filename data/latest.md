@@ -1,16 +1,16 @@
 # Security feed: last 14 days
 
-Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-29 20:08 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-29T07:23:44+00:00)
-- ABC News: OK (last success: 2026-12-29T07:23:44+00:00)
-- Sulat: OK (last success: 2026-12-29T07:23:44+00:00)
-- CISA KEV: OK (last success: 2026-12-29T07:23:44+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-29T07:23:44+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-29T20:08:55+00:00)
+- ABC News: OK (last success: 2026-12-29T20:08:55+00:00)
+- Sulat: OK (last success: 2026-12-29T20:08:55+00:00)
+- CISA KEV: OK (last success: 2026-12-29T20:08:55+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-29T20:08:55+00:00)
 
-## Microsoft Security Blog (9)
+## Microsoft Security Blog (8)
 
 - 2026-12-23 [Behind the prompts: What agentic attackers’ own conversations reveal](<https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/>)
 - 2026-12-23 [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](<https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/>)
@@ -20,10 +20,10 @@ Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing
 - 2026-12-18 [MDASH helps teams strengthen cryptography in source code](<https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/>)
 - 2026-12-18 [Accelerating the transition to stronger cryptography](<https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/>)
 - 2026-12-17 [How Project Hyenas found a missing reference in ksmbd](<https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/>)
-- 2026-12-15 [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](<https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/>)
 
-## ABC News (11)
+## ABC News (12)
 
+- 2026-12-29 [Facial recognition paused in ACT Woolworths stores after cyber attacks](<https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470>)
 - 2026-12-29 [Alone Australia winner Gina Chick is ready for the 'hackapocalypse'](<https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652>)
 - 2026-12-28 [Britain is facing a cyber attack on critical systems. Is Australia prepared?](<https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358>)
 - 2026-12-28 [Scale of Bunnings cyber attack will take a long time to understand, expert warns](<https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342>)
@@ -36,8 +36,10 @@ Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (24)
+## Sulat (26)
 
+- 2026-12-29 [Google says a hacker copied Gemini code](<https://news.sulat.com/2026/12/30/gemini-code-theft/>)
+- 2026-12-29 [What InfronAI’s cyber tuning does to Qwen4](<https://news.sulat.com/2026/12/29/qwen4-cyber/>)
 - 2026-12-29 [Marsh sees a surge in cyber insurance claims](<https://news.sulat.com/2026/12/29/marsh-cyber-insurance-claims/>)
 - 2026-12-28 [The 134,500 security flaws Anthropic says Claude helped find](<https://news.sulat.com/2026/12/29/project-glasswing-vulnerabilities/>)
 - 2026-12-28 [How to check your Ansible collections after the Galaxy breach](<https://news.sulat.com/2026/12/29/ansible-galaxy-compromise/>)
@@ -63,8 +65,12 @@ Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing
 - 2026-12-24 [Microsoft read hackers’ chats with their AI agents](<https://news.sulat.com/2026/12/24/attacker-ai-agent-chats/>)
 - 2026-12-24 [Xerox and Kodak shares jump as hacks revive paper and film](<https://news.sulat.com/2026/12/24/xerox-kodak-shares/>)
 
-## CISA KEV (44)
+## CISA KEV (48)
 
+- 2026-12-29 [CVE-2026-52728 pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-52728>)
+- 2026-12-29 [CVE-2026-161211 Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-161211>)
+- 2026-12-29 [CVE-2026-149358 CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-149358>)
+- 2026-12-29 [CVE-2020-15175 GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2020-15175>)
 - 2026-12-28 [CVE-2026-155261 Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-155261>)
 - 2026-12-28 [CVE-2026-152654 SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-152654>)
 - 2026-12-28 [CVE-2026-139968 Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-139968>)
@@ -110,8 +116,16 @@ Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing
 - 2026-12-16 [CVE-2022-26771 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-26771>)
 - 2026-12-16 [CVE-2022-0342 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-0342>)
 
-## Microsoft MSRC (627)
+## Microsoft MSRC (380)
 
+- 2026-12-29 [CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709>)
+- 2026-12-29 [CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830>)
+- 2026-12-29 [CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720>)
+- 2026-12-29 [CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617>)
+- 2026-12-29 [CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386>)
+- 2026-12-29 [CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703>)
+- 2026-12-29 [CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701>)
+- 2026-12-29 [CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256>)
 - 2026-12-28 [CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921>)
 - 2026-12-28 [CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912>)
 - 2026-12-28 [CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134>)
@@ -184,12 +198,4 @@ Updated 2026-12-29 07:23 UTC. Titles and links only; open the link before citing
 - 2026-12-22 [Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251>)
 - 2026-12-22 [Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250>)
 - 2026-12-22 [Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248>)
-- 2026-12-22 [Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247>)
-- 2026-12-22 [Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244>)
-- 2026-12-22 [Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242>)
-- 2026-12-22 [Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241>)
-- 2026-12-22 [Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237>)
-- 2026-12-22 [Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908>)
-- 2026-12-22 [Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858>)
-- 2026-12-22 [Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842>)
-- ...and 547 more in data/items.json
+- ...and 300 more in data/items.json

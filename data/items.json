@@ -1,5 +1,71 @@
 [
  {
+  "source": "Sulat",
+  "title": "Google says a hacker copied Gemini code",
+  "link": "https://news.sulat.com/2026/12/30/gemini-code-theft/",
+  "date": "2026-12-29T19:55:48+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Microsoft MSRC",
+  "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+  "date": "2026-12-29T16:00:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "What InfronAI’s cyber tuning does to Qwen4",
+  "link": "https://news.sulat.com/2026/12/29/qwen4-cyber/",
+  "date": "2026-12-29T09:20:00+00:00"
+ },
+ {
+  "source": "ABC News",
+  "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+  "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+  "date": "2026-12-29T08:46:24+00:00"
+ },
+ {
   "source": "ABC News",
   "title": "Alone Australia winner Gina Chick is ready for the 'hackapocalypse'",
   "link": "https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652",
@@ -10,6 +76,30 @@
   "title": "Marsh sees a surge in cyber insurance claims",
   "link": "https://news.sulat.com/2026/12/29/marsh-cyber-insurance-claims/",
   "date": "2026-12-29T02:08:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-52728 pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+  "date": "2026-12-29T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-161211 Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+  "date": "2026-12-29T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-149358 CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+  "date": "2026-12-29T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2020-15175 GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+  "date": "2026-12-29T00:00:00+00:00"
  },
  {
   "source": "Sulat",
@@ -22036,23 +22126,5 @@
   "title": "Chromium: CVE-2026-118304 Improper input validation in SVG",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118304",
   "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-70125 Microsoft Office Outlook Remote Code Execution Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70125",
-  "date": "2026-10-30T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-69446 Microsoft Edge (Chromium-based) Elevation of Privilege Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69446",
-  "date": "2026-10-30T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "CVE-2026-118147 Visual Studio Spoofing Vulnerability",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118147",
-  "date": "2026-10-30T14:00:00+00:00"
  }
 ]
