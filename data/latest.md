@@ -1,30 +1,30 @@
 # Security feed: last 14 days
 
-Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-30 19:42 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-30T06:49:15+00:00)
-- Google Threat Intelligence: OK (last success: 2026-12-30T06:49:15+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-30T19:42:58+00:00)
+- Google Threat Intelligence: OK (last success: 2026-12-30T19:42:58+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2026-12-30T06:49:15+00:00)
-- Sulat: OK (last success: 2026-12-30T06:49:15+00:00)
-- CISA KEV: OK (last success: 2026-12-30T06:49:15+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-30T06:49:15+00:00)
-- The DFIR Report: OK (last success: 2026-12-30T06:49:15+00:00)
-- iTnews Security: OK (last success: 2026-12-30T06:49:15+00:00)
-- Palo Alto Unit 42: OK (last success: 2026-12-30T06:49:15+00:00)
-- Okta Security: OK (last success: 2026-12-30T06:49:15+00:00)
-- BleepingComputer: OK (last success: 2026-12-30T06:49:15+00:00)
-- Elastic Security Labs: OK (last success: 2026-12-30T06:49:15+00:00)
-- Cisco Talos: OK (last success: 2026-12-30T06:49:15+00:00)
-- GitHub Security Blog: OK (last success: 2026-12-30T06:49:15+00:00)
-- AWS Security Blog: OK (last success: 2026-12-30T06:49:15+00:00)
-- AWS Security Bulletins: OK (last success: 2026-12-30T06:49:15+00:00)
-- CISA Cybersecurity Advisories: OK (last success: 2026-12-30T06:49:15+00:00)
-- UK NCSC: OK (last success: 2026-12-30T06:49:15+00:00)
-- Have I Been Pwned: OK (last success: 2026-12-30T06:49:15+00:00)
+- ABC News: OK (last success: 2026-12-30T19:42:58+00:00)
+- Sulat: OK (last success: 2026-12-30T19:42:58+00:00)
+- CISA KEV: OK (last success: 2026-12-30T19:42:58+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-30T19:42:58+00:00)
+- The DFIR Report: OK (last success: 2026-12-30T19:42:58+00:00)
+- iTnews Security: OK (last success: 2026-12-30T19:42:58+00:00)
+- Palo Alto Unit 42: OK (last success: 2026-12-30T19:42:58+00:00)
+- Okta Security: OK (last success: 2026-12-30T19:42:58+00:00)
+- BleepingComputer: OK (last success: 2026-12-30T19:42:58+00:00)
+- Elastic Security Labs: OK (last success: 2026-12-30T19:42:58+00:00)
+- Cisco Talos: OK (last success: 2026-12-30T19:42:58+00:00)
+- GitHub Security Blog: OK (last success: 2026-12-30T19:42:58+00:00)
+- AWS Security Blog: OK (last success: 2026-12-30T19:42:58+00:00)
+- AWS Security Bulletins: OK (last success: 2026-12-30T19:42:58+00:00)
+- CISA Cybersecurity Advisories: OK (last success: 2026-12-30T19:42:58+00:00)
+- UK NCSC: OK (last success: 2026-12-30T19:42:58+00:00)
+- Have I Been Pwned: OK (last success: 2026-12-30T19:42:58+00:00)
 
 ## Microsoft Security Blog (8)
 
@@ -63,8 +63,9 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (30)
+## Sulat (31)
 
+- 2026-12-30 [How to run the FBI’s tests for fast cyberattacks](<https://news.sulat.com/2026/12/30/fbi-countershift-guides/>)
 - 2026-12-30 [Apache’s internal systems were breached through a public demo](<https://news.sulat.com/2026/12/30/apache-software-foundation-breach/>)
 - 2026-12-30 [How thieves turned a hacked app into gift cards](<https://news.sulat.com/2026/12/30/karma-app-hack/>)
 - 2026-12-29 [South Korea visa breach exposed passport photo pages](<https://news.sulat.com/2026/12/30/south-korea-immigration-breach/>)
@@ -125,7 +126,7 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-151754>)
 - 2026-12-17 [CVE-2026-133146 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-133146>)
 
-## Microsoft MSRC (358)
+## Microsoft MSRC (356)
 
 - 2026-12-29 [CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709>)
 - 2026-12-29 [CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830>)
@@ -207,7 +208,7 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-22 [Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251>)
 - 2026-12-22 [Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250>)
 - 2026-12-22 [Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248>)
-- ...and 278 more in data/items.json
+- ...and 276 more in data/items.json
 
 ## The DFIR Report (0)
 
@@ -243,8 +244,15 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930](<https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/>)
 - 2026-12-17 [December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)](<https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/>)
 
-## BleepingComputer (15)
+## BleepingComputer (22)
 
+- 2026-12-30 [Princess Cruises phishing emails use real customer booking data](<https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/>)
+- 2026-12-30 [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](<https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/>)
+- 2026-12-30 [Apache Software Foundation discloses breach, resets credentials](<https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/>)
+- 2026-12-30 [Webinar: Why protecting passwords is no longer enough](<https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/>)
+- 2026-12-30 [26-year-old Linux glibc flaw gives hackers root on most distros](<https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/>)
+- 2026-12-30 [Coinbase says Christmas Day hack didn't affect customer funds](<https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/>)
+- 2026-12-30 [New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](<https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/>)
 - 2026-12-29 [PaperCut patches seven flaws exploited in zero-day attacks](<https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/>)
 - 2026-12-29 [Hackers exploit critical RCE flaw in ByteDance AI agent](<https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/>)
 - 2026-12-29 [Wyoming declares state of emergency after flood of cyberattacks](<https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/>)
@@ -261,21 +269,20 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-28 [Anthropic removes Claude app system scanner after privacy backlash](<https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/>)
 - 2026-12-28 [Microsoft to disable Exchange Online basic auth by default in January](<https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/>)
 
-## Elastic Security Labs (5)
+## Elastic Security Labs (4)
 
 - 2026-12-28 [How we traced an AWS intrusion to three CyberStrikeAI hosts](<https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure>)
 - 2026-12-22 [Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security](<https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse>)
 - 2026-12-18 [SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities](<https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke>)
 - 2026-12-17 [Agentic telemetry is evolving; are your security detections keeping up?](<https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections>)
-- 2026-12-16 [How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat](<https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring>)
 
-## Cisco Talos (2)
+## Cisco Talos (1)
 
 - 2026-12-17 [Pour one out for our incident response friends](<https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/>)
-- 2026-12-16 [Bridging PR and cyber research with Blake Thompson Heuer](<https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/>)
 
 ## GitHub Security Blog (8)
 
+- 2026-12-30 [Coding agents, automation, and Git under the hood: Top blog posts of 2026](<https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/>)
 - 2026-12-29 [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](<https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/>)
 - 2026-12-28 [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](<https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/>)
 - 2026-12-22 [What if your data analytics agent can learn in between requests?](<https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/>)
@@ -283,7 +290,6 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-21 [These are the Copilot skills GitHub employees use every day](<https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/>)
 - 2026-12-18 [Adding custom CodeQL queries to Code Scanning](<https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/>)
 - 2026-12-17 [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](<https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/>)
-- 2026-12-16 [How to use evals to make GitHub Copilot more effective](<https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/>)
 
 ## AWS Security Blog (11)
 
@@ -299,7 +305,7 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [What to do when you suspect a security event in your AWS account](<https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/>)
 - 2026-12-17 [Accelerating PQC migration on AWS](<https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/>)
 
-## AWS Security Bulletins (17)
+## AWS Security Bulletins (16)
 
 - 2026-12-22 [CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library](<https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/>)
 - 2026-12-21 [CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server](<https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/>)
@@ -317,9 +323,8 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK](<https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/>)
 - 2026-12-16 [CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows](<https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/>)
 - 2026-12-16 [CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin](<https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/>)
-- 2026-12-16 [CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI](<https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/>)
 
-## CISA Cybersecurity Advisories (18)
+## CISA Cybersecurity Advisories (17)
 
 - 2026-12-29 [CISA Adds Four Known Exploited Vulnerabilities to Catalog](<https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog>)
 - 2026-12-28 [CISA Adds Three Known Exploited Vulnerabilities to Catalog](<https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog>)
@@ -338,14 +343,13 @@ Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [DPS Telecom NetGuardian832-G5](<https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02>)
 - 2026-12-17 [Crebri Technologies ERP](<https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01>)
 - 2026-12-17 [CISA Adds Three Known Exploited Vulnerabilities to Catalog](<https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog>)
-- 2026-12-16 [CISA Adds 22 Known Exploited Vulnerabilities to Catalog](<https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog>)
 
-## UK NCSC (1)
+## UK NCSC (0)
 
-- 2026-12-16 [Supporting the UK through the migration to post-quantum cryptography](<https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography>)
 
-## Have I Been Pwned (5)
+## Have I Been Pwned (6)
 
+- 2026-12-30 [Vail Resorts - 8,945,406 breached accounts](<https://haveibeenpwned.com/Breach/Vail>)
 - 2026-12-28 [Leaked.cx - 327,296 breached accounts](<https://haveibeenpwned.com/Breach/LeakedCx>)
 - 2026-12-28 [Mouvement Réformateur - 57,678 breached accounts](<https://haveibeenpwned.com/Breach/MR>)
 - 2026-12-24 [CCIJP - 84,944 breached accounts](<https://haveibeenpwned.com/Breach/CCIJP>)

@@ -1,5 +1,65 @@
 [
  {
+  "source": "BleepingComputer",
+  "title": "Princess Cruises phishing emails use real customer booking data",
+  "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+  "date": "2026-12-30T16:31:42+00:00"
+ },
+ {
+  "source": "GitHub Security Blog",
+  "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+  "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+  "date": "2026-12-30T16:00:00+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+  "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+  "date": "2026-12-30T15:26:18+00:00"
+ },
+ {
+  "source": "Have I Been Pwned",
+  "title": "Vail Resorts - 8,945,406 breached accounts",
+  "link": "https://haveibeenpwned.com/Breach/Vail",
+  "date": "2026-12-30T14:30:42+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Apache Software Foundation discloses breach, resets credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+  "date": "2026-12-30T13:58:29+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Webinar: Why protecting passwords is no longer enough",
+  "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+  "date": "2026-12-30T13:10:18+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+  "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+  "date": "2026-12-30T12:51:52+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+  "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+  "date": "2026-12-30T09:16:32+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "How to run the FBI’s tests for fast cyberattacks",
+  "link": "https://news.sulat.com/2026/12/30/fbi-countershift-guides/",
+  "date": "2026-12-30T08:23:15+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+  "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+  "date": "2026-12-30T08:14:11+00:00"
+ },
+ {
   "source": "Sulat",
   "title": "Apache’s internal systems were breached through a public demo",
   "link": "https://news.sulat.com/2026/12/30/apache-software-foundation-breach/",
@@ -23290,305 +23350,5 @@
   "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
   "link": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
   "date": "2026-11-02T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium CVE-2026-91732: Missing authorization",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91732",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118359 Memory corruption in V8",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118359",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118358 Memory corruption in WebAudio",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118358",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118357 Use after free in FileSystem",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118357",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118356 Use after free in WTF",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118356",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118355 Improper input validation in Command",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118355",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118354 Improper input validation in Skia",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118354",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118353 Use after free in Paint",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118353",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118352 Memory corruption in Cache",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118352",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118351 Memory corruption in Skia",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118351",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118350 Use after free in Turbolev",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118350",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118349 Memory corruption in Payments",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118349",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118348 Improper input validation in Skia",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118348",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118347 Use after free in FileSystem",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118347",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118346 Use after free in Compositing",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118346",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118345 Use after free in PDFium",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118345",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118344 Use after free in Layout",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118344",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118343 Improper input validation in ReadingList",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118343",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118342 Out of bounds write in Editing",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118342",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118341 Use after free in Modularization",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118341",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118340 Memory corruption in Skia",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118340",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118339 Use after free in Animation",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118339",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118338 Use after free in Animation",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118338",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118337 Improper access control in Forms",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118337",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118336 Improper input validation in Headless",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118336",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118335 Improper input validation in Metrics",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118335",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118334 Use after free in ImageCapture",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118334",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118333 Missing authorization in Video",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118333",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118332 Improper input validation in Compositing",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118332",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118331 Improper input validation in FileAPI",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118331",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118330 Use after free in Browser",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118330",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118329 Improper input validation in ANGLE",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118329",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118328 Improper input validation in WebRTC",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118328",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118327 Memory corruption in Media",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118327",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118322 Memory corruption in ANGLE",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118322",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118320 Memory corruption in V8",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118320",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118319 Memory corruption in Skia",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118319",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118318 Improper access control in V8",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118318",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118317 Memory corruption in HTML",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118317",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118316 Improper input validation in V8",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118316",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118315 Improper input validation in SVG",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118315",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118313 Use after free in Video",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118313",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118312 Memory corruption in Paint",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118312",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118311 Memory corruption in Media",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118311",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118310 Improper input validation in Views",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118310",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118308 Use after free in SVG",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118308",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118307 Use after free in Paint",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118307",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118306 Memory corruption in FileSystem",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118306",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118305 Memory corruption in Turbolev",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118305",
-  "date": "2026-10-31T14:00:00+00:00"
- },
- {
-  "source": "Microsoft MSRC",
-  "title": "Chromium: CVE-2026-118304 Improper input validation in SVG",
-  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118304",
-  "date": "2026-10-31T14:00:00+00:00"
  }
 ]
