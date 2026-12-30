@@ -1,30 +1,30 @@
 # Security feed: last 14 days
 
-Updated 2026-12-30 03:29 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-30 06:49 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-30T03:29:27+00:00)
-- Google Threat Intelligence: OK (last success: 2026-12-30T03:29:27+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-30T06:49:15+00:00)
+- Google Threat Intelligence: OK (last success: 2026-12-30T06:49:15+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2026-12-30T03:29:27+00:00)
-- Sulat: OK (last success: 2026-12-30T03:29:27+00:00)
-- CISA KEV: OK (last success: 2026-12-30T03:29:27+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-30T03:29:27+00:00)
-- The DFIR Report: OK (last success: 2026-12-30T03:29:27+00:00)
-- iTnews Security: FAILED, URLError: <urlopen error timed out> (last success: never)
-- Palo Alto Unit 42: OK (last success: 2026-12-30T03:29:27+00:00)
-- Okta Security: OK (last success: 2026-12-30T03:29:27+00:00)
-- BleepingComputer: OK (last success: 2026-12-30T03:29:27+00:00)
-- Elastic Security Labs: OK (last success: 2026-12-30T03:29:27+00:00)
-- Cisco Talos: OK (last success: 2026-12-30T03:29:27+00:00)
-- GitHub Security Blog: OK (last success: 2026-12-30T03:29:27+00:00)
-- AWS Security Blog: OK (last success: 2026-12-30T03:29:27+00:00)
-- AWS Security Bulletins: OK (last success: 2026-12-30T03:29:27+00:00)
-- CISA Cybersecurity Advisories: OK (last success: 2026-12-30T03:29:27+00:00)
-- UK NCSC: OK (last success: 2026-12-30T03:29:27+00:00)
-- Have I Been Pwned: OK (last success: 2026-12-30T03:29:27+00:00)
+- ABC News: OK (last success: 2026-12-30T06:49:15+00:00)
+- Sulat: OK (last success: 2026-12-30T06:49:15+00:00)
+- CISA KEV: OK (last success: 2026-12-30T06:49:15+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-30T06:49:15+00:00)
+- The DFIR Report: OK (last success: 2026-12-30T06:49:15+00:00)
+- iTnews Security: OK (last success: 2026-12-30T06:49:15+00:00)
+- Palo Alto Unit 42: OK (last success: 2026-12-30T06:49:15+00:00)
+- Okta Security: OK (last success: 2026-12-30T06:49:15+00:00)
+- BleepingComputer: OK (last success: 2026-12-30T06:49:15+00:00)
+- Elastic Security Labs: OK (last success: 2026-12-30T06:49:15+00:00)
+- Cisco Talos: OK (last success: 2026-12-30T06:49:15+00:00)
+- GitHub Security Blog: OK (last success: 2026-12-30T06:49:15+00:00)
+- AWS Security Blog: OK (last success: 2026-12-30T06:49:15+00:00)
+- AWS Security Bulletins: OK (last success: 2026-12-30T06:49:15+00:00)
+- CISA Cybersecurity Advisories: OK (last success: 2026-12-30T06:49:15+00:00)
+- UK NCSC: OK (last success: 2026-12-30T06:49:15+00:00)
+- Have I Been Pwned: OK (last success: 2026-12-30T06:49:15+00:00)
 
 ## Microsoft Security Blog (8)
 
@@ -63,8 +63,9 @@ Updated 2026-12-30 03:29 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (29)
+## Sulat (30)
 
+- 2026-12-30 [Apache’s internal systems were breached through a public demo](<https://news.sulat.com/2026/12/30/apache-software-foundation-breach/>)
 - 2026-12-30 [How thieves turned a hacked app into gift cards](<https://news.sulat.com/2026/12/30/karma-app-hack/>)
 - 2026-12-29 [South Korea visa breach exposed passport photo pages](<https://news.sulat.com/2026/12/30/south-korea-immigration-breach/>)
 - 2026-12-29 [Rubrik’s CEO says recovery is now cybersecurity’s front line](<https://news.sulat.com/2026/12/30/rubrik-ceo-cybersecurity-essay/>)
@@ -124,7 +125,7 @@ Updated 2026-12-30 03:29 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-151754>)
 - 2026-12-17 [CVE-2026-133146 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-133146>)
 
-## Microsoft MSRC (380)
+## Microsoft MSRC (358)
 
 - 2026-12-29 [CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709>)
 - 2026-12-29 [CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830>)
@@ -206,13 +207,24 @@ Updated 2026-12-30 03:29 UTC. Titles and links only; open the link before citing
 - 2026-12-22 [Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251>)
 - 2026-12-22 [Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250>)
 - 2026-12-22 [Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248>)
-- ...and 300 more in data/items.json
+- ...and 278 more in data/items.json
 
 ## The DFIR Report (0)
 
 
-## iTnews Security (0)
+## iTnews Security (11)
 
+- 2026-12-29 [Google says hacker stole code of two Gemini AI models](<https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-23 [Apple says iOS security flaw exploited](<https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-23 [ASIC, Finance, ATO to pause some online services for over a week](<https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-22 [nib breach hits "internal document storage system"](<https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-21 [Dutch prosecutors say ShinyHunters hacking suspect ordered murder of Google researcher](<https://www.itnews.com.au/news/dutch-prosecutors-say-shinyhunters-hacking-suspect-ordered-murder-of-google-researcher-631238?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-21 [Gov delays scam prevention framework by three months](<https://www.itnews.com.au/news/gov-delays-scam-prevention-framework-by-three-months-631224?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-20 [Kmart and Aldi Australia disclose cyberattacks](<https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-20 [Home Affairs "non-core online services" hit by cyber attack](<https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-18 [AMP Bank home loan customers caught in data breach](<https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-17 [Canadian researchers find Israeli-made hacking tool capable of spying on WeChat users](<https://www.itnews.com.au/news/canadian-researchers-find-israeli-made-hacking-tool-capable-of-spying-onwechat-users-631192?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
+- 2026-12-16 [NSW, ACT Police 'take online reporting services offline'](<https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 
 ## Palo Alto Unit 42 (6)
 

@@ -1,9 +1,21 @@
 [
  {
   "source": "Sulat",
+  "title": "Apache’s internal systems were breached through a public demo",
+  "link": "https://news.sulat.com/2026/12/30/apache-software-foundation-breach/",
+  "date": "2026-12-30T06:03:29+00:00"
+ },
+ {
+  "source": "Sulat",
   "title": "How thieves turned a hacked app into gift cards",
   "link": "https://news.sulat.com/2026/12/30/karma-app-hack/",
   "date": "2026-12-30T01:26:36+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Google says hacker stole code of two Gemini AI models",
+  "link": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-29T23:13:00+00:00"
  },
  {
   "source": "ABC News",
@@ -900,6 +912,18 @@
   "date": "2026-12-23T12:00:00+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "Apple says iOS security flaw exploited",
+  "link": "https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-23T06:59:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "ASIC, Finance, ATO to pause some online services for over a week",
+  "link": "https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-23T04:02:00+00:00"
+ },
+ {
   "source": "Microsoft Security Blog",
   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
@@ -1242,6 +1266,12 @@
   "date": "2026-12-22T08:27:53+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "nib breach hits \"internal document storage system\"",
+  "link": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-22T06:48:00+00:00"
+ },
+ {
   "source": "Microsoft Security Blog",
   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
@@ -1258,6 +1288,12 @@
   "title": "CVE-2026-138442 ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
   "date": "2026-12-22T00:00:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Dutch prosecutors say ShinyHunters hacking suspect ordered murder of Google researcher",
+  "link": "https://www.itnews.com.au/news/dutch-prosecutors-say-shinyhunters-hacking-suspect-ordered-murder-of-google-researcher-631238?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-21T23:50:00+00:00"
  },
  {
   "source": "Palo Alto Unit 42",
@@ -1306,6 +1342,24 @@
   "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
   "link": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
   "date": "2026-12-21T14:00:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Gov delays scam prevention framework by three months",
+  "link": "https://www.itnews.com.au/news/gov-delays-scam-prevention-framework-by-three-months-631224?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-21T05:48:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Kmart and Aldi Australia disclose cyberattacks",
+  "link": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-20T20:53:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Home Affairs \"non-core online services\" hit by cyber attack",
+  "link": "https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-20T20:53:00+00:00"
  },
  {
   "source": "Have I Been Pwned",
@@ -2748,6 +2802,12 @@
   "date": "2026-12-18T12:00:00+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "AMP Bank home loan customers caught in data breach",
+  "link": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-18T10:18:00+00:00"
+ },
+ {
   "source": "CISA KEV",
   "title": "CVE-2026-155117 Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
@@ -2860,6 +2920,12 @@
   "title": "How Project Hyenas found a missing reference in ksmbd",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
   "date": "2026-12-17T21:07:16+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Canadian researchers find Israeli-made hacking tool capable of spying on WeChat users",
+  "link": "https://www.itnews.com.au/news/canadian-researchers-find-israeli-made-hacking-tool-capable-of-spying-onwechat-users-631192?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-17T20:54:00+00:00"
  },
  {
   "source": "AWS Security Blog",
@@ -3120,6 +3186,12 @@
   "date": "2026-12-16T23:00:45+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "NSW, ACT Police 'take online reporting services offline'",
+  "link": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-16T20:25:00+00:00"
+ },
+ {
   "source": "AWS Security Bulletins",
   "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
   "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
@@ -3298,6 +3370,18 @@
   "title": "Chromium CVE-2026-141683: Use after free in Canvas.",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
   "date": "2026-12-16T05:34:43+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Stolen Woolworths data left on open server for days",
+  "link": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-16T03:33:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Optus fined over MFA challenges for customer account changes",
+  "link": "https://www.itnews.com.au/news/optus-fined-over-mfa-challenges-for-customer-account-changes-631134?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-16T01:40:00+00:00"
  },
  {
   "source": "Okta Security",
@@ -5118,6 +5202,12 @@
   "date": "2026-12-14T22:00:47+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "Akira ransomware group disrupted by police",
+  "link": "https://www.itnews.com.au/news/akira-ransomware-group-disrupted-by-police-631108?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-14T20:42:00+00:00"
+ },
+ {
   "source": "AWS Security Blog",
   "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
   "link": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
@@ -5154,10 +5244,28 @@
   "date": "2026-12-14T14:44:06+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "Bunnings hack hit more systems in ecommerce stack",
+  "link": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-14T05:59:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Woolworths takes initial $180m hit from cyber attacks",
+  "link": "https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-14T00:26:00+00:00"
+ },
+ {
   "source": "Okta Security",
   "title": "HashiCorp CI Compromise (HCSEC-2026-64)",
   "link": "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/",
   "date": "2026-12-14T00:00:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
+  "link": "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-13T20:48:00+00:00"
  },
  {
   "source": "Have I Been Pwned",
@@ -5220,6 +5328,12 @@
   "date": "2026-12-11T11:54:42+00:00"
  },
  {
+  "source": "iTnews Security",
+  "title": "David Jones customer information system breached",
+  "link": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-11T11:12:00+00:00"
+ },
+ {
   "source": "Microsoft MSRC",
   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
@@ -5230,6 +5344,18 @@
   "title": "Microsoft Releases Update to Address CVE-2026-105519",
   "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
   "date": "2026-12-11T01:30:30+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "A-G's Dept reveals breach of practitioner register",
+  "link": "https://www.itnews.com.au/news/a-gs-dept-reveals-breach-of-practitioner-register-631056?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-11T01:29:00+00:00"
+ },
+ {
+  "source": "iTnews Security",
+  "title": "Microsoft rushes out second IIS fix for another exploited bug",
+  "link": "https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-11T00:01:00+00:00"
  },
  {
   "source": "Okta Security",
