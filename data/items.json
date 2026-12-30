@@ -4578,6 +4578,12 @@
   "date": "2026-12-10T16:00:00+00:00"
  },
  {
+  "source": "Google Threat Intelligence",
+  "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+  "date": "2026-12-10T10:00:00+00:00"
+ },
+ {
   "source": "CISA KEV",
   "title": "CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
@@ -14220,6 +14226,12 @@
   "date": "2026-11-19T16:00:00+00:00"
  },
  {
+  "source": "Google Threat Intelligence",
+  "title": "ARMORY CASTLE Exploits vSphere",
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
+  "date": "2026-11-19T14:00:00+00:00"
+ },
+ {
   "source": "Microsoft MSRC",
   "title": "CVE-2026-118148 Active Directory Domain Services Elevation of Privilege Vulnerability",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118148",
@@ -14292,6 +14304,12 @@
   "date": "2026-11-17T16:00:00+00:00"
  },
  {
+  "source": "Google Threat Intelligence",
+  "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/",
+  "date": "2026-11-17T14:00:00+00:00"
+ },
+ {
   "source": "CISA KEV",
   "title": "CVE-2026-115731 Perforce Puppet Enterprise: Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
@@ -14314,6 +14332,12 @@
   "title": "CVE-2026-105544 .NET Elevation of Privilege Vulnerability",
   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105544",
   "date": "2026-11-16T16:00:00+00:00"
+ },
+ {
+  "source": "Google Threat Intelligence",
+  "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+  "date": "2026-11-16T14:00:00+00:00"
  },
  {
   "source": "Microsoft MSRC",
@@ -21856,6 +21880,18 @@
   "title": "CVE-2026-119977 WordPress WordPress Core: WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
   "date": "2026-11-03T00:00:00+00:00"
+ },
+ {
+  "source": "Google Threat Intelligence",
+  "title": "Shutting the Door on the XCPE Botnet",
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
+  "date": "2026-11-02T14:00:00+00:00"
+ },
+ {
+  "source": "Google Threat Intelligence",
+  "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
+  "date": "2026-11-02T14:00:00+00:00"
  },
  {
   "source": "Microsoft MSRC",

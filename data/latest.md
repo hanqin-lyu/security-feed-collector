@@ -1,16 +1,17 @@
 # Security feed: last 14 days
 
-Updated 2026-12-30 03:00 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-30 03:26 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-30T03:00:51+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-30T03:26:30+00:00)
+- Google Threat Intelligence: OK (last success: 2026-12-30T03:26:30+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2026-12-30T03:00:51+00:00)
-- Sulat: OK (last success: 2026-12-30T03:00:51+00:00)
-- CISA KEV: OK (last success: 2026-12-30T03:00:51+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-30T03:00:51+00:00)
+- ABC News: OK (last success: 2026-12-30T03:26:30+00:00)
+- Sulat: OK (last success: 2026-12-30T03:26:30+00:00)
+- CISA KEV: OK (last success: 2026-12-30T03:26:30+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-30T03:26:30+00:00)
 
 ## Microsoft Security Blog (8)
 
@@ -22,6 +23,9 @@ Updated 2026-12-30 03:00 UTC. Titles and links only; open the link before citing
 - 2026-12-18 [MDASH helps teams strengthen cryptography in source code](<https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/>)
 - 2026-12-18 [Accelerating the transition to stronger cryptography](<https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/>)
 - 2026-12-17 [How Project Hyenas found a missing reference in ksmbd](<https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/>)
+
+## Google Threat Intelligence (0)
+
 
 ## ASD ACSC Alerts (0)
 
