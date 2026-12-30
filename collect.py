@@ -8,11 +8,13 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+MAX_WORKERS = 5
 KEEP_DAYS = 60
 DIGEST_DAYS = 14
 DIGEST_MAX = 80  # per source; Patch Tuesday alone can add over 1,000 MSRC items
@@ -105,6 +107,14 @@ def digest(items, status, now):
     return "\n".join(lines) + "\n"
 
 
+def read_source(source, fetch):
+    parse = parse_kev if source.get("type") == "kev" else parse_feed
+    entries = list(parse(fetch(source["url"])))
+    if not any(title and link.startswith(("https://", "http://")) for title, link, _ in entries):
+        raise ValueError("no usable items in feed")
+    return entries
+
+
 def main(fetch=fetch, root=ROOT, now=None):
     now = now or datetime.now(timezone.utc).replace(microsecond=0)
     config = load(root / "sources.json", None)
@@ -116,14 +126,15 @@ def main(fetch=fetch, root=ROOT, now=None):
     cutoff = now - timedelta(days=KEEP_DAYS)
     status = {}
 
-    for source in config["sources"]:
+    # Fetch and parse concurrently, then merge in config order on the main thread.
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        results = [pool.submit(read_source, source, fetch) for source in config["sources"]]
+
+    for source, result in zip(config["sources"], results):
         name = source["name"]
         previous = old_status.get(name, {}).get("last_success")
         try:
-            parse = parse_kev if source.get("type") == "kev" else parse_feed
-            entries = list(parse(fetch(source["url"])))
-            if not entries:
-                raise ValueError("no items in feed")
+            entries = result.result()
             for title, link, date in entries:
                 if not title or not link.startswith(("https://", "http://")):
                     continue

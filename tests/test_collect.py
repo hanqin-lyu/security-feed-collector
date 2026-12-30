@@ -1,7 +1,9 @@
 import json
 import sys
 import tempfile
+import threading
 import unittest
+from unittest.mock import patch
 import urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
@@ -63,6 +65,30 @@ class CollectTest(unittest.TestCase):
 
     def test_total_failure_fails_the_run(self):
         self.assertEqual(collect.main(lambda u: self.fetch("b"), self.root, NOW), 1)
+
+    def test_bounded_parallel_fetch(self):
+        barrier = threading.Barrier(2, timeout=5)
+        threads = set()
+        lock = threading.Lock()
+
+        def fetch(url):
+            with lock:
+                threads.add(threading.get_ident())
+            if url in ("a", "k"):
+                barrier.wait()
+            return self.fetch(url)
+
+        with patch.object(collect, "MAX_WORKERS", 2):
+            collect.main(fetch, self.root, NOW)
+        self.assertEqual(len(threads), 2)
+        status = self.read("status.json")
+        self.assertEqual(list(status), ["News", "KEV", "Blocked"])
+        self.assertEqual([s["ok"] for s in status.values()], [True, True, False])
+
+    def test_unusable_feed_is_reported(self):
+        invalid = rss(("Example", "/relative", "2026-12-24"))
+        self.assertEqual(collect.main(lambda url: invalid, self.root, NOW), 1)
+        self.assertIn("no usable items", self.read("status.json")["News"]["error"])
 
     def test_atom(self):
         raw = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>T</title>

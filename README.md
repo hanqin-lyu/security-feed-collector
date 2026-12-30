@@ -1,6 +1,6 @@
 # security-feed-collector
 
-Collects security news from a small, fixed list of trusted sources every 6 hours and stores it as plain files. I use it as the shared input for my fortnightly security briefings.
+Collects security news from a fixed list of trusted sources every 6 hours and stores it as plain files. I use it as the shared input for my fortnightly security briefings.
 
 ## Output
 
@@ -11,6 +11,8 @@ Collects security news from a small, fixed list of trusted sources every 6 hours
 Only titles, links and dates are stored. Open the link before citing anything.
 
 ## Sources
+
+Up to five feeds are fetched and parsed concurrently. Results are merged in configuration order.
 
 Edit `sources.json` to add or remove a feed. Sources with `"filter": true` publish general news, so only titles matching `keywords` are kept.
 
