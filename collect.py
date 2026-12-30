@@ -17,7 +17,7 @@ KEEP_DAYS = 60
 DIGEST_DAYS = 14
 DIGEST_MAX = 80  # per source; Patch Tuesday alone can add over 1,000 MSRC items
 MAX_BYTES = 20_000_000
-USER_AGENT = "security-feed-collector/1.0 (+https://github.com/hanqin-lyu/security-feed-collector)"
+USER_AGENT = "security-feed-collector/1.0"
 
 
 def clean(text):
