@@ -1,14 +1,16 @@
 # Security feed: last 14 days
 
-Updated 2026-12-29 20:08 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-30 02:58 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-29T20:08:55+00:00)
-- ABC News: OK (last success: 2026-12-29T20:08:55+00:00)
-- Sulat: OK (last success: 2026-12-29T20:08:55+00:00)
-- CISA KEV: OK (last success: 2026-12-29T20:08:55+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-29T20:08:55+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-30T02:58:30+00:00)
+- ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
+- ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
+- ABC News: OK (last success: 2026-12-30T02:58:30+00:00)
+- Sulat: OK (last success: 2026-12-30T02:58:30+00:00)
+- CISA KEV: OK (last success: 2026-12-30T02:58:30+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-30T02:58:30+00:00)
 
 ## Microsoft Security Blog (8)
 
@@ -21,8 +23,16 @@ Updated 2026-12-29 20:08 UTC. Titles and links only; open the link before citing
 - 2026-12-18 [Accelerating the transition to stronger cryptography](<https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/>)
 - 2026-12-17 [How Project Hyenas found a missing reference in ksmbd](<https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/>)
 
-## ABC News (12)
+## ASD ACSC Alerts (0)
 
+
+## ASD ACSC Advisories (0)
+
+
+## ABC News (14)
+
+- 2026-12-29 [Sophisticated hacking tool found on Grazia website](<https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716>)
+- 2026-12-29 [Google says Gemini AI code stolen by hackers in potential world first](<https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416>)
 - 2026-12-29 [Facial recognition paused in ACT Woolworths stores after cyber attacks](<https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470>)
 - 2026-12-29 [Alone Australia winner Gina Chick is ready for the 'hackapocalypse'](<https://www.abc.net.au/news/2026-12-29/gina-chick-explains-how-shes-fighting-the-hackapocalypse/107540652>)
 - 2026-12-28 [Britain is facing a cyber attack on critical systems. Is Australia prepared?](<https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358>)
@@ -36,8 +46,11 @@ Updated 2026-12-29 20:08 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (26)
+## Sulat (29)
 
+- 2026-12-30 [How thieves turned a hacked app into gift cards](<https://news.sulat.com/2026/12/30/karma-app-hack/>)
+- 2026-12-29 [South Korea visa breach exposed passport photo pages](<https://news.sulat.com/2026/12/30/south-korea-immigration-breach/>)
+- 2026-12-29 [Rubrik’s CEO says recovery is now cybersecurity’s front line](<https://news.sulat.com/2026/12/30/rubrik-ceo-cybersecurity-essay/>)
 - 2026-12-29 [Google says a hacker copied Gemini code](<https://news.sulat.com/2026/12/30/gemini-code-theft/>)
 - 2026-12-29 [What InfronAI’s cyber tuning does to Qwen4](<https://news.sulat.com/2026/12/29/qwen4-cyber/>)
 - 2026-12-29 [Marsh sees a surge in cyber insurance claims](<https://news.sulat.com/2026/12/29/marsh-cyber-insurance-claims/>)
@@ -65,7 +78,7 @@ Updated 2026-12-29 20:08 UTC. Titles and links only; open the link before citing
 - 2026-12-24 [Microsoft read hackers’ chats with their AI agents](<https://news.sulat.com/2026/12/24/attacker-ai-agent-chats/>)
 - 2026-12-24 [Xerox and Kodak shares jump as hacks revive paper and film](<https://news.sulat.com/2026/12/24/xerox-kodak-shares/>)
 
-## CISA KEV (48)
+## CISA KEV (26)
 
 - 2026-12-29 [CVE-2026-52728 pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-52728>)
 - 2026-12-29 [CVE-2026-161211 Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-161211>)
@@ -93,28 +106,6 @@ Updated 2026-12-29 20:08 UTC. Titles and links only; open the link before citing
 - 2026-12-17 [CVE-2026-154269 Drupal Core: Drupal Core Missing Authorization Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-154269>)
 - 2026-12-17 [CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-151754>)
 - 2026-12-17 [CVE-2026-133146 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-133146>)
-- 2026-12-16 [CVE-2026-86934 Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-86934>)
-- 2026-12-16 [CVE-2026-58073 Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-58073>)
-- 2026-12-16 [CVE-2026-58072 Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-58072>)
-- 2026-12-16 [CVE-2026-41225 F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-41225>)
-- 2026-12-16 [CVE-2026-145705 Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-145705>)
-- 2026-12-16 [CVE-2026-142383 Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-142383>)
-- 2026-12-16 [CVE-2026-131524 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-131524>)
-- 2026-12-16 [CVE-2026-120017 SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-120017>)
-- 2026-12-16 [CVE-2025-54249 Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2025-54249>)
-- 2026-12-16 [CVE-2025-46337 ADOdb ADOdb: ADOdb SQL Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2025-46337>)
-- 2026-12-16 [CVE-2025-4576 Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2025-4576>)
-- 2026-12-16 [CVE-2025-4388 Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2025-4388>)
-- 2026-12-16 [CVE-2025-4123 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2025-4123>)
-- 2026-12-16 [CVE-2025-29927 Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2025-29927>)
-- 2026-12-16 [CVE-2024-38474 Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2024-38474>)
-- 2026-12-16 [CVE-2024-37152 Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2024-37152>)
-- 2026-12-16 [CVE-2024-3157 Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2024-3157>)
-- 2026-12-16 [CVE-2024-25608 Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2024-25608>)
-- 2026-12-16 [CVE-2023-45648 Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2023-45648>)
-- 2026-12-16 [CVE-2022-32793 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-32793>)
-- 2026-12-16 [CVE-2022-26771 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-26771>)
-- 2026-12-16 [CVE-2022-0342 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2022-0342>)
 
 ## Microsoft MSRC (380)
 
