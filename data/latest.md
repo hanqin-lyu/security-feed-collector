@@ -1,16 +1,16 @@
 # Security feed: last 14 days
 
-Updated 2026-12-30 02:58 UTC. Titles and links only; open the link before citing it.
+Updated 2026-12-30 03:00 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-30T02:58:30+00:00)
+- Microsoft Security Blog: OK (last success: 2026-12-30T03:00:51+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2026-12-30T02:58:30+00:00)
-- Sulat: OK (last success: 2026-12-30T02:58:30+00:00)
-- CISA KEV: OK (last success: 2026-12-30T02:58:30+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-30T02:58:30+00:00)
+- ABC News: OK (last success: 2026-12-30T03:00:51+00:00)
+- Sulat: OK (last success: 2026-12-30T03:00:51+00:00)
+- CISA KEV: OK (last success: 2026-12-30T03:00:51+00:00)
+- Microsoft MSRC: OK (last success: 2026-12-30T03:00:51+00:00)
 
 ## Microsoft Security Blog (8)
 
