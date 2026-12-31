@@ -1,5 +1,65 @@
 [
  {
+  "source": "iTnews Security",
+  "title": "Woolworths restores SAP and cloud infrastructure after cyberattacks",
+  "link": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2026-12-31T04:30:00+00:00"
+ },
+ {
+  "source": "ABC News",
+  "title": "Woolworths reveals $1 billion cost of cyber attack",
+  "link": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+  "date": "2026-12-31T01:39:03+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "date": "2026-12-30T22:47:28+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "RPG Stealer is Mac malware that poses as a Chrome update",
+  "link": "https://news.sulat.com/2026/12/31/rpg-stealer/",
+  "date": "2026-12-30T22:30:00+00:00"
+ },
+ {
+  "source": "Palo Alto Unit 42",
+  "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+  "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+  "date": "2026-12-30T21:00:43+00:00"
+ },
+ {
+  "source": "Microsoft Security Blog",
+  "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+  "date": "2026-12-30T21:00:00+00:00"
+ },
+ {
+  "source": "AWS Security Bulletins",
+  "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+  "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+  "date": "2026-12-30T20:57:17+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Trapman is a fake company for AI hackers to get lost in",
+  "link": "https://news.sulat.com/2026/12/31/trapman-honeypot/",
+  "date": "2026-12-30T20:45:00+00:00"
+ },
+ {
+  "source": "AWS Security Bulletins",
+  "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+  "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+  "date": "2026-12-30T20:05:33+00:00"
+ },
+ {
+  "source": "AWS Security Bulletins",
+  "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+  "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+  "date": "2026-12-30T19:43:52+00:00"
+ },
+ {
   "source": "BleepingComputer",
   "title": "Princess Cruises phishing emails use real customer booking data",
   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -42,6 +102,18 @@
   "date": "2026-12-30T12:51:52+00:00"
  },
  {
+  "source": "UK NCSC",
+  "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+  "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+  "date": "2026-12-30T12:00:00+00:00"
+ },
+ {
+  "source": "CISA Cybersecurity Advisories",
+  "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+  "date": "2026-12-30T12:00:00+00:00"
+ },
+ {
   "source": "BleepingComputer",
   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
@@ -70,6 +142,54 @@
   "title": "How thieves turned a hacked app into gift cards",
   "link": "https://news.sulat.com/2026/12/30/karma-app-hack/",
   "date": "2026-12-30T01:26:36+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-94182 PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-160619 PaperCut MF: PaperCut MF Deserialization of Untrusted Data Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-160618 PaperCut NG/MF: PaperCut MF External Control of File Name or Path Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-160616 PaperCut PaperCut NG/MF: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-149566 Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-13403 Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-107105 Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-107101 Trellix Trellix HX Console: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+  "date": "2026-12-30T00:00:00+00:00"
  },
  {
   "source": "iTnews Security",
