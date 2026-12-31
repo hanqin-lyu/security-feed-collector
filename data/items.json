@@ -1,5 +1,59 @@
 [
  {
+  "source": "BleepingComputer",
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "date": "2026-12-31T16:14:11+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+  "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "date": "2026-12-31T15:49:47+00:00"
+ },
+ {
+  "source": "Palo Alto Unit 42",
+  "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+  "link": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+  "date": "2026-12-31T15:00:31+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Zoho confirms data breach after hackers compromise employee accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+  "date": "2026-12-31T14:45:30+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Decepticon and the 98% hacking claim",
+  "link": "https://news.sulat.com/2027/01/01/decepticon-red-team-agent/",
+  "date": "2026-12-31T14:42:00+00:00"
+ },
+ {
+  "source": "CISA Cybersecurity Advisories",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "date": "2026-12-31T12:00:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Auckland Airport breach puts passport and licence numbers at risk",
+  "link": "https://news.sulat.com/2026/12/31/auckland-airport-data-breach/",
+  "date": "2026-12-31T09:12:00+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+  "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+  "date": "2026-12-31T08:15:23+00:00"
+ },
+ {
+  "source": "ABC News",
+  "title": "CommSec customers have passport details stolen in third-party hack",
+  "link": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+  "date": "2026-12-31T06:59:53+00:00"
+ },
+ {
   "source": "iTnews Security",
   "title": "Woolworths restores SAP and cloud infrastructure after cyberattacks",
   "link": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
@@ -10,6 +64,12 @@
   "title": "Woolworths reveals $1 billion cost of cyber attack",
   "link": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
   "date": "2026-12-31T01:39:03+00:00"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2026-160777 Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+  "date": "2026-12-31T00:00:00+00:00"
  },
  {
   "source": "BleepingComputer",
