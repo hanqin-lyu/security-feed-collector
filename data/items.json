@@ -1,5 +1,65 @@
 [
  {
+  "source": "iTnews Security",
+  "title": "Chemist Warehouse finds breach of declined payments dataset",
+  "link": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+  "date": "2027-01-01T06:58:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Smiggle, Peter Alexander and Chemist Warehouse hit by data breaches",
+  "link": "https://news.sulat.com/2027/01/01/smiggle-chemist-warehouse-data-breach/",
+  "date": "2027-01-01T06:38:00+00:00"
+ },
+ {
+  "source": "ABC News",
+  "title": "Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches",
+  "link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
+  "date": "2027-01-01T04:01:08+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Plaud breach exposed customers’ recordings",
+  "link": "https://news.sulat.com/2027/01/01/plaud-data-breach/",
+  "date": "2027-01-01T02:25:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "MAI Cyber 2 Flash arrives in Microsoft’s MDASH code scanner",
+  "link": "https://news.sulat.com/2027/01/01/mai-cyber-2-flash/",
+  "date": "2027-01-01T00:46:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "France shuts its ID agency’s online services after a data breach",
+  "link": "https://news.sulat.com/2027/01/01/france-titres-data-breach/",
+  "date": "2026-12-31T21:45:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Datadog breach exposed partners’ API keys",
+  "link": "https://news.sulat.com/2027/01/01/datadog-partner-breach/",
+  "date": "2026-12-31T21:30:00+00:00"
+ },
+ {
+  "source": "Sulat",
+  "title": "Cash demand jumps as AI cyber attacks spread",
+  "link": "https://news.sulat.com/2027/01/01/cash-cyber-attacks/",
+  "date": "2026-12-31T21:15:00+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "date": "2026-12-31T20:56:54+00:00"
+ },
+ {
+  "source": "Microsoft Security Blog",
+  "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+  "date": "2026-12-31T20:00:00+00:00"
+ },
+ {
   "source": "BleepingComputer",
   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",

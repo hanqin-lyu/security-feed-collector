@@ -1,33 +1,34 @@
 # Security feed: last 14 days
 
-Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing it.
+Updated 2027-01-01 07:14 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2026-12-31T19:58:38+00:00)
-- Google Threat Intelligence: OK (last success: 2026-12-31T19:58:38+00:00)
+- Microsoft Security Blog: OK (last success: 2027-01-01T07:14:06+00:00)
+- Google Threat Intelligence: OK (last success: 2027-01-01T07:14:06+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2026-12-31T19:58:38+00:00)
-- Sulat: OK (last success: 2026-12-31T19:58:38+00:00)
-- CISA KEV: OK (last success: 2026-12-31T19:58:38+00:00)
-- Microsoft MSRC: OK (last success: 2026-12-31T19:58:38+00:00)
-- The DFIR Report: OK (last success: 2026-12-31T19:58:38+00:00)
-- iTnews Security: OK (last success: 2026-12-31T19:58:38+00:00)
-- Palo Alto Unit 42: OK (last success: 2026-12-31T19:58:38+00:00)
-- Okta Security: OK (last success: 2026-12-31T19:58:38+00:00)
-- BleepingComputer: OK (last success: 2026-12-31T19:58:38+00:00)
-- Elastic Security Labs: OK (last success: 2026-12-31T19:58:38+00:00)
-- Cisco Talos: OK (last success: 2026-12-31T19:58:38+00:00)
-- GitHub Security Blog: OK (last success: 2026-12-31T19:58:38+00:00)
-- AWS Security Blog: OK (last success: 2026-12-31T19:58:38+00:00)
-- AWS Security Bulletins: OK (last success: 2026-12-31T19:58:38+00:00)
-- CISA Cybersecurity Advisories: OK (last success: 2026-12-31T19:58:38+00:00)
-- UK NCSC: OK (last success: 2026-12-31T19:58:38+00:00)
-- Have I Been Pwned: OK (last success: 2026-12-31T19:58:38+00:00)
+- ABC News: OK (last success: 2027-01-01T07:14:06+00:00)
+- Sulat: OK (last success: 2027-01-01T07:14:06+00:00)
+- CISA KEV: OK (last success: 2027-01-01T07:14:06+00:00)
+- Microsoft MSRC: OK (last success: 2027-01-01T07:14:06+00:00)
+- The DFIR Report: OK (last success: 2027-01-01T07:14:06+00:00)
+- iTnews Security: OK (last success: 2027-01-01T07:14:06+00:00)
+- Palo Alto Unit 42: OK (last success: 2027-01-01T07:14:06+00:00)
+- Okta Security: OK (last success: 2027-01-01T07:14:06+00:00)
+- BleepingComputer: OK (last success: 2027-01-01T07:14:06+00:00)
+- Elastic Security Labs: OK (last success: 2027-01-01T07:14:06+00:00)
+- Cisco Talos: OK (last success: 2027-01-01T07:14:06+00:00)
+- GitHub Security Blog: OK (last success: 2027-01-01T07:14:06+00:00)
+- AWS Security Blog: OK (last success: 2027-01-01T07:14:06+00:00)
+- AWS Security Bulletins: OK (last success: 2027-01-01T07:14:06+00:00)
+- CISA Cybersecurity Advisories: OK (last success: 2027-01-01T07:14:06+00:00)
+- UK NCSC: OK (last success: 2027-01-01T07:14:06+00:00)
+- Have I Been Pwned: OK (last success: 2027-01-01T07:14:06+00:00)
 
 ## Microsoft Security Blog (9)
 
+- 2026-12-31 [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](<https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/>)
 - 2026-12-30 [Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks](<https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/>)
 - 2026-12-23 [Behind the prompts: What agentic attackers’ own conversations reveal](<https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/>)
 - 2026-12-23 [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](<https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/>)
@@ -36,7 +37,6 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-21 [Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks](<https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/>)
 - 2026-12-18 [MDASH helps teams strengthen cryptography in source code](<https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/>)
 - 2026-12-18 [Accelerating the transition to stronger cryptography](<https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/>)
-- 2026-12-17 [How Project Hyenas found a missing reference in ksmbd](<https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/>)
 
 ## Google Threat Intelligence (0)
 
@@ -47,8 +47,9 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 ## ASD ACSC Advisories (0)
 
 
-## ABC News (16)
+## ABC News (17)
 
+- 2027-01-01 [Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches](<https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748>)
 - 2026-12-31 [CommSec customers have passport details stolen in third-party hack](<https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210>)
 - 2026-12-31 [Woolworths reveals $1 billion cost of cyber attack](<https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270>)
 - 2026-12-29 [Sophisticated hacking tool found on Grazia website](<https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716>)
@@ -66,8 +67,14 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-25 [Electrolux e-commerce sites latest to be hacked by card-skimmers](<https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006>)
 - 2026-12-24 [Ukraine and Russia accuse each other of breaching holiday ceasefire](<https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120>)
 
-## Sulat (35)
+## Sulat (41)
 
+- 2027-01-01 [Smiggle, Peter Alexander and Chemist Warehouse hit by data breaches](<https://news.sulat.com/2027/01/01/smiggle-chemist-warehouse-data-breach/>)
+- 2027-01-01 [Plaud breach exposed customers’ recordings](<https://news.sulat.com/2027/01/01/plaud-data-breach/>)
+- 2027-01-01 [MAI Cyber 2 Flash arrives in Microsoft’s MDASH code scanner](<https://news.sulat.com/2027/01/01/mai-cyber-2-flash/>)
+- 2026-12-31 [France shuts its ID agency’s online services after a data breach](<https://news.sulat.com/2027/01/01/france-titres-data-breach/>)
+- 2026-12-31 [Datadog breach exposed partners’ API keys](<https://news.sulat.com/2027/01/01/datadog-partner-breach/>)
+- 2026-12-31 [Cash demand jumps as AI cyber attacks spread](<https://news.sulat.com/2027/01/01/cash-cyber-attacks/>)
 - 2026-12-31 [Decepticon and the 98% hacking claim](<https://news.sulat.com/2027/01/01/decepticon-red-team-agent/>)
 - 2026-12-31 [Auckland Airport breach puts passport and licence numbers at risk](<https://news.sulat.com/2026/12/31/auckland-airport-data-breach/>)
 - 2026-12-30 [RPG Stealer is Mac malware that poses as a Chrome update](<https://news.sulat.com/2026/12/31/rpg-stealer/>)
@@ -104,7 +111,7 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-24 [Microsoft read hackers’ chats with their AI agents](<https://news.sulat.com/2026/12/24/attacker-ai-agent-chats/>)
 - 2026-12-24 [Xerox and Kodak shares jump as hacks revive paper and film](<https://news.sulat.com/2026/12/24/xerox-kodak-shares/>)
 
-## CISA KEV (32)
+## CISA KEV (22)
 
 - 2026-12-31 [CVE-2026-160777 Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-160777>)
 - 2026-12-30 [CVE-2026-94182 PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-94182>)
@@ -128,16 +135,6 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-23 [CVE-2026-125615 Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-125615>)
 - 2026-12-22 [CVE-2026-145459 Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-145459>)
 - 2026-12-22 [CVE-2026-138442 ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-138442>)
-- 2026-12-18 [CVE-2026-155117 Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-155117>)
-- 2026-12-18 [CVE-2026-155112 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-155112>)
-- 2026-12-18 [CVE-2026-155111 Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-155111>)
-- 2026-12-18 [CVE-2026-152079 Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-152079>)
-- 2026-12-18 [CVE-2026-152070 Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-152070>)
-- 2026-12-18 [CVE-2026-146888 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-146888>)
-- 2026-12-18 [CVE-2026-146879 Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-146879>)
-- 2026-12-18 [CVE-2026-146868 Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-146868>)
-- 2026-12-18 [CVE-2026-146859 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-146859>)
-- 2026-12-18 [CVE-2026-146857 Mitel MiCollab: Mitel MiCollab SQL Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-146857>)
 
 ## Microsoft MSRC (342)
 
@@ -228,6 +225,7 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 
 ## iTnews Security (11)
 
+- 2027-01-01 [Chemist Warehouse finds breach of declined payments dataset](<https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 - 2026-12-31 [Woolworths restores SAP and cloud infrastructure after cyberattacks](<https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 - 2026-12-29 [Google says hacker stole code of two Gemini AI models](<https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 - 2026-12-23 [Apple says iOS security flaw exploited](<https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
@@ -238,7 +236,6 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-20 [Kmart and Aldi Australia disclose cyberattacks](<https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 - 2026-12-20 [Home Affairs "non-core online services" hit by cyber attack](<https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 - 2026-12-18 [AMP Bank home loan customers caught in data breach](<https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
-- 2026-12-17 [Canadian researchers find Israeli-made hacking tool capable of spying on WeChat users](<https://www.itnews.com.au/news/canadian-researchers-find-israeli-made-hacking-tool-capable-of-spying-onwechat-users-631192?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed>)
 
 ## Palo Alto Unit 42 (7)
 
@@ -255,8 +252,9 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-23 [Shrinking your attack surface for the agentic era](<https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/>)
 - 2026-12-21 [State-aligned ARTEX operator targets chipmakers and newsmakers](<https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/>)
 
-## BleepingComputer (27)
+## BleepingComputer (28)
 
+- 2026-12-31 [Virginia declares state of emergency over escalating AI cyberattacks](<https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/>)
 - 2026-12-31 [Anthropic confirms failed cyberattacks amid Google AI breach](<https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/>)
 - 2026-12-31 [Vail Resorts data breach exposed personal info of 8.9 million guests](<https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/>)
 - 2026-12-31 [Zoho confirms data breach after hackers compromise employee accounts](<https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/>)
@@ -294,7 +292,7 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 ## Cisco Talos (0)
 
 
-## GitHub Security Blog (8)
+## GitHub Security Blog (7)
 
 - 2026-12-30 [Coding agents, automation, and Git under the hood: Top blog posts of 2026](<https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/>)
 - 2026-12-29 [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](<https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/>)
@@ -303,9 +301,8 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-21 [Highlights from Git 2.98](<https://blog.github.com/open-source/git/highlights-from-git-2-98/>)
 - 2026-12-21 [These are the Copilot skills GitHub employees use every day](<https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/>)
 - 2026-12-18 [Adding custom CodeQL queries to Code Scanning](<https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/>)
-- 2026-12-17 [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](<https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/>)
 
-## AWS Security Blog (7)
+## AWS Security Blog (6)
 
 - 2026-12-22 [Inside the new architecture behind AWS Continuum for Penetration Testing](<https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/>)
 - 2026-12-22 [Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope](<https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/>)
@@ -313,9 +310,8 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-21 [Introducing the new rule management experience in the AWS WAF console](<https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/>)
 - 2026-12-19 [How to detect and defend against ARTEX AI agent activity in your AWS environment](<https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/>)
 - 2026-12-19 [Managing vulnerabilities across the software lifecycle on AWS](<https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/>)
-- 2026-12-17 [Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore](<https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/>)
 
-## AWS Security Bulletins (16)
+## AWS Security Bulletins (9)
 
 - 2026-12-30 [CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin](<https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/>)
 - 2026-12-30 [CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension](<https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/>)
@@ -326,13 +322,6 @@ Updated 2026-12-31 19:58 UTC. Titles and links only; open the link before citing
 - 2026-12-18 [Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)](<https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/>)
 - 2026-12-18 [Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)](<https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/>)
 - 2026-12-18 [Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)](<https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/>)
-- 2026-12-17 [PHP Foundation Security Releases – December 17, 2026](<https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/>)
-- 2026-12-17 [CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt](<https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/>)
-- 2026-12-17 [Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues](<https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/>)
-- 2026-12-17 [Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)](<https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/>)
-- 2026-12-17 [CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling](<https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/>)
-- 2026-12-17 [Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)](<https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/>)
-- 2026-12-17 [Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)](<https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/>)
 
 ## CISA Cybersecurity Advisories (7)
 
