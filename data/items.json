@@ -23602,11 +23602,5 @@
   "title": "Harvard - 850,537 breached accounts",
   "link": "https://haveibeenpwned.com/Breach/Harvard",
   "date": "2026-11-03T07:24:50+00:00"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-119977 WordPress WordPress Core: WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
-  "date": "2026-11-03T00:00:00+00:00"
  }
 ]

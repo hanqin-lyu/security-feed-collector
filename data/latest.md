@@ -1,30 +1,30 @@
 # Security feed: last 14 days
 
-Updated 2027-01-01 20:02 UTC. Titles and links only; open the link before citing it.
+Updated 2027-01-02 06:45 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2027-01-01T20:02:30+00:00)
-- Google Threat Intelligence: OK (last success: 2027-01-01T20:02:30+00:00)
+- Microsoft Security Blog: OK (last success: 2027-01-02T06:45:18+00:00)
+- Google Threat Intelligence: OK (last success: 2027-01-02T06:45:18+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2027-01-01T20:02:30+00:00)
-- Sulat: OK (last success: 2027-01-01T20:02:30+00:00)
-- CISA KEV: OK (last success: 2027-01-01T20:02:30+00:00)
-- Microsoft MSRC: OK (last success: 2027-01-01T20:02:30+00:00)
-- The DFIR Report: OK (last success: 2027-01-01T20:02:30+00:00)
-- iTnews Security: OK (last success: 2027-01-01T20:02:30+00:00)
-- Palo Alto Unit 42: OK (last success: 2027-01-01T20:02:30+00:00)
-- Okta Security: OK (last success: 2027-01-01T20:02:30+00:00)
-- BleepingComputer: OK (last success: 2027-01-01T20:02:30+00:00)
-- Elastic Security Labs: OK (last success: 2027-01-01T20:02:30+00:00)
-- Cisco Talos: OK (last success: 2027-01-01T20:02:30+00:00)
-- GitHub Security Blog: OK (last success: 2027-01-01T20:02:30+00:00)
-- AWS Security Blog: OK (last success: 2027-01-01T20:02:30+00:00)
-- AWS Security Bulletins: OK (last success: 2027-01-01T20:02:30+00:00)
-- CISA Cybersecurity Advisories: OK (last success: 2027-01-01T20:02:30+00:00)
-- UK NCSC: OK (last success: 2027-01-01T20:02:30+00:00)
-- Have I Been Pwned: OK (last success: 2027-01-01T20:02:30+00:00)
+- ABC News: OK (last success: 2027-01-02T06:45:18+00:00)
+- Sulat: OK (last success: 2027-01-02T06:45:18+00:00)
+- CISA KEV: OK (last success: 2027-01-02T06:45:18+00:00)
+- Microsoft MSRC: OK (last success: 2027-01-02T06:45:18+00:00)
+- The DFIR Report: OK (last success: 2027-01-02T06:45:18+00:00)
+- iTnews Security: OK (last success: 2027-01-02T06:45:18+00:00)
+- Palo Alto Unit 42: OK (last success: 2027-01-02T06:45:18+00:00)
+- Okta Security: OK (last success: 2027-01-02T06:45:18+00:00)
+- BleepingComputer: OK (last success: 2027-01-02T06:45:18+00:00)
+- Elastic Security Labs: OK (last success: 2027-01-02T06:45:18+00:00)
+- Cisco Talos: OK (last success: 2027-01-02T06:45:18+00:00)
+- GitHub Security Blog: OK (last success: 2027-01-02T06:45:18+00:00)
+- AWS Security Blog: OK (last success: 2027-01-02T06:45:18+00:00)
+- AWS Security Bulletins: OK (last success: 2027-01-02T06:45:18+00:00)
+- CISA Cybersecurity Advisories: OK (last success: 2027-01-02T06:45:18+00:00)
+- UK NCSC: OK (last success: 2027-01-02T06:45:18+00:00)
+- Have I Been Pwned: OK (last success: 2027-01-02T06:45:18+00:00)
 
 ## Microsoft Security Blog (7)
 
@@ -137,7 +137,7 @@ Updated 2027-01-01 20:02 UTC. Titles and links only; open the link before citing
 - 2026-12-22 [CVE-2026-145459 Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-145459>)
 - 2026-12-22 [CVE-2026-138442 ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability](<https://nvd.nist.gov/vuln/detail/CVE-2026-138442>)
 
-## Microsoft MSRC (123)
+## Microsoft MSRC (115)
 
 - 2026-12-29 [CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709>)
 - 2026-12-29 [CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830>)
@@ -219,7 +219,7 @@ Updated 2027-01-01 20:02 UTC. Titles and links only; open the link before citing
 - 2026-12-22 [Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251>)
 - 2026-12-22 [Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250>)
 - 2026-12-22 [Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome](<https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248>)
-- ...and 43 more in data/items.json
+- ...and 35 more in data/items.json
 
 ## The DFIR Report (0)
 
@@ -284,11 +284,10 @@ Updated 2027-01-01 20:02 UTC. Titles and links only; open the link before citing
 - 2026-12-28 [Anthropic removes Claude app system scanner after privacy backlash](<https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/>)
 - 2026-12-28 [Microsoft to disable Exchange Online basic auth by default in January](<https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/>)
 
-## Elastic Security Labs (3)
+## Elastic Security Labs (2)
 
 - 2026-12-28 [How we traced an AWS intrusion to three CyberStrikeAI hosts](<https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure>)
 - 2026-12-22 [Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security](<https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse>)
-- 2026-12-18 [SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities](<https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke>)
 
 ## Cisco Talos (0)
 
@@ -302,26 +301,20 @@ Updated 2027-01-01 20:02 UTC. Titles and links only; open the link before citing
 - 2026-12-21 [Highlights from Git 2.98](<https://blog.github.com/open-source/git/highlights-from-git-2-98/>)
 - 2026-12-21 [These are the Copilot skills GitHub employees use every day](<https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/>)
 
-## AWS Security Blog (6)
+## AWS Security Blog (4)
 
 - 2026-12-22 [Inside the new architecture behind AWS Continuum for Penetration Testing](<https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/>)
 - 2026-12-22 [Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope](<https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/>)
 - 2026-12-21 [AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope](<https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/>)
 - 2026-12-21 [Introducing the new rule management experience in the AWS WAF console](<https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/>)
-- 2026-12-19 [How to detect and defend against ARTEX AI agent activity in your AWS environment](<https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/>)
-- 2026-12-19 [Managing vulnerabilities across the software lifecycle on AWS](<https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/>)
 
-## AWS Security Bulletins (9)
+## AWS Security Bulletins (5)
 
 - 2026-12-30 [CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin](<https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/>)
 - 2026-12-30 [CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension](<https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/>)
 - 2026-12-30 [CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel](<https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/>)
 - 2026-12-22 [CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library](<https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/>)
 - 2026-12-21 [CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server](<https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/>)
-- 2026-12-18 [CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP](<https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/>)
-- 2026-12-18 [Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)](<https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/>)
-- 2026-12-18 [Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)](<https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/>)
-- 2026-12-18 [Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)](<https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/>)
 
 ## CISA Cybersecurity Advisories (6)
 
