@@ -1,30 +1,30 @@
 # Security feed: last 14 days
 
-Updated 2027-01-02 06:45 UTC. Titles and links only; open the link before citing it.
+Updated 2027-01-02 18:34 UTC. Titles and links only; open the link before citing it.
 
 ## Source status
 
-- Microsoft Security Blog: OK (last success: 2027-01-02T06:45:18+00:00)
-- Google Threat Intelligence: OK (last success: 2027-01-02T06:45:18+00:00)
+- Microsoft Security Blog: OK (last success: 2027-01-02T18:34:13+00:00)
+- Google Threat Intelligence: OK (last success: 2027-01-02T18:34:13+00:00)
 - ASD ACSC Alerts: FAILED, TimeoutError: The read operation timed out (last success: never)
 - ASD ACSC Advisories: FAILED, TimeoutError: The read operation timed out (last success: never)
-- ABC News: OK (last success: 2027-01-02T06:45:18+00:00)
-- Sulat: OK (last success: 2027-01-02T06:45:18+00:00)
-- CISA KEV: OK (last success: 2027-01-02T06:45:18+00:00)
-- Microsoft MSRC: OK (last success: 2027-01-02T06:45:18+00:00)
-- The DFIR Report: OK (last success: 2027-01-02T06:45:18+00:00)
-- iTnews Security: OK (last success: 2027-01-02T06:45:18+00:00)
-- Palo Alto Unit 42: OK (last success: 2027-01-02T06:45:18+00:00)
-- Okta Security: OK (last success: 2027-01-02T06:45:18+00:00)
-- BleepingComputer: OK (last success: 2027-01-02T06:45:18+00:00)
-- Elastic Security Labs: OK (last success: 2027-01-02T06:45:18+00:00)
-- Cisco Talos: OK (last success: 2027-01-02T06:45:18+00:00)
-- GitHub Security Blog: OK (last success: 2027-01-02T06:45:18+00:00)
-- AWS Security Blog: OK (last success: 2027-01-02T06:45:18+00:00)
-- AWS Security Bulletins: OK (last success: 2027-01-02T06:45:18+00:00)
-- CISA Cybersecurity Advisories: OK (last success: 2027-01-02T06:45:18+00:00)
-- UK NCSC: OK (last success: 2027-01-02T06:45:18+00:00)
-- Have I Been Pwned: OK (last success: 2027-01-02T06:45:18+00:00)
+- ABC News: OK (last success: 2027-01-02T18:34:13+00:00)
+- Sulat: OK (last success: 2027-01-02T18:34:13+00:00)
+- CISA KEV: OK (last success: 2027-01-02T18:34:13+00:00)
+- Microsoft MSRC: OK (last success: 2027-01-02T18:34:13+00:00)
+- The DFIR Report: OK (last success: 2027-01-02T18:34:13+00:00)
+- iTnews Security: OK (last success: 2027-01-02T18:34:13+00:00)
+- Palo Alto Unit 42: OK (last success: 2027-01-02T18:34:13+00:00)
+- Okta Security: OK (last success: 2027-01-02T18:34:13+00:00)
+- BleepingComputer: OK (last success: 2027-01-02T18:34:13+00:00)
+- Elastic Security Labs: OK (last success: 2027-01-02T18:34:13+00:00)
+- Cisco Talos: OK (last success: 2027-01-02T18:34:13+00:00)
+- GitHub Security Blog: OK (last success: 2027-01-02T18:34:13+00:00)
+- AWS Security Blog: OK (last success: 2027-01-02T18:34:13+00:00)
+- AWS Security Bulletins: OK (last success: 2027-01-02T18:34:13+00:00)
+- CISA Cybersecurity Advisories: OK (last success: 2027-01-02T18:34:13+00:00)
+- UK NCSC: OK (last success: 2027-01-02T18:34:13+00:00)
+- Have I Been Pwned: OK (last success: 2027-01-02T18:34:13+00:00)
 
 ## Microsoft Security Blog (7)
 
@@ -252,8 +252,10 @@ Updated 2027-01-02 06:45 UTC. Titles and links only; open the link before citing
 - 2026-12-23 [Shrinking your attack surface for the agentic era](<https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/>)
 - 2026-12-21 [State-aligned ARTEX operator targets chipmakers and newsmakers](<https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/>)
 
-## BleepingComputer (29)
+## BleepingComputer (31)
 
+- 2027-01-02 [Roblox warns of malicious games that can hack players' Windows PCs](<https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/>)
+- 2027-01-02 [The biggest cybersecurity and cyberattack stories of 2026](<https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/>)
 - 2027-01-01 [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](<https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/>)
 - 2026-12-31 [Virginia declares state of emergency over escalating AI cyberattacks](<https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/>)
 - 2026-12-31 [Anthropic confirms failed cyberattacks amid Google AI breach](<https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/>)

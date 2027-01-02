@@ -1,5 +1,17 @@
 [
  {
+  "source": "BleepingComputer",
+  "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+  "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+  "date": "2027-01-02T16:04:44+00:00"
+ },
+ {
+  "source": "BleepingComputer",
+  "title": "The biggest cybersecurity and cyberattack stories of 2026",
+  "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+  "date": "2027-01-02T15:11:21+00:00"
+ },
+ {
   "source": "Sulat",
   "title": "ProjectDiscovery says its own AI agents put a credential stealer in Nuclei templates",
   "link": "https://news.sulat.com/2027/01/02/nuclei-templates-incident/",
@@ -23584,23 +23596,5 @@
   "title": "CVE-2024-27834 Apple Multiple Products: Apple Multiple Products Improper Authentication Vulnerability",
   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834",
   "date": "2026-11-04T00:00:00+00:00"
- },
- {
-  "source": "UK NCSC",
-  "title": "Artificial intelligence and cyber intrusion",
-  "link": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
-  "date": "2026-11-03T12:00:00+00:00"
- },
- {
-  "source": "UK NCSC",
-  "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-  "link": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
-  "date": "2026-11-03T12:00:00+00:00"
- },
- {
-  "source": "Have I Been Pwned",
-  "title": "Harvard - 850,537 breached accounts",
-  "link": "https://haveibeenpwned.com/Breach/Harvard",
-  "date": "2026-11-03T07:24:50+00:00"
  }
 ]
